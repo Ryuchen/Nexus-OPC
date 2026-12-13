@@ -1,47 +1,95 @@
-[简体中文](README.zh-CN.md) · [English](README.md) · [日本語](README.ja.md) · **한국어**
+<h1 align="center"><img src="art/B01.png" alt="" width="48" valign="middle" /> Nexus-OPC</h1>
 
-# Nexus-OPC
+<p align="center"><samp>13개 장 · 실습 97단계 · 협업 사례 54개</samp><br /><sub><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <strong>한국어</strong></sub></p>
 
-**1인 기업 실전 안내서**　·　Ryuchen
+<h2 align="center">1인 기업과 AI 동료 27명</h2>
 
-![Nexus-OPC](art/studio.png)
+<p align="center">Ryuchen이 그림으로 풀어낸 1인 기업 안내서입니다. 첫 의뢰부터 독립 검토까지 따라가며 무엇을 맡기고 언제 직접 결정할지 살펴보세요.</p>
 
-비서에게 맡긴 일에 접수 번호만 돌아왔다. 답은 어디서 사라졌을까. 사라진 회신을 따라가며 분담과 검증, 복구가 가능한 팀을 만든다.
+<h3 align="center"><a href="book/ko/01.md"><ins>1장부터 읽기 →</ins></a> &nbsp;·&nbsp; <a href="book/ko/case.md"><ins>종이로 N17 실습하기 →</ins></a></h3>
 
-13장 97단계마다 그림과 할 일, 확인 기준을 담았다. [탕후이의 수정 사례](plates/S19.md)에서 근거가 부족할 때 누가 기다리고 누가 답하는지 살펴보자.
+<p align="center"><a href="book/ko/01.md"><img src="art/studio.png" alt="밤의 작업실에서 주황색 의뢰서 한 장을 따라가는 대표와 AI 동료들" width="960" /></a></p>
 
-[읽기 시작](book/ko/01.md)　·　[동료 27명](book/ko/team.md)　·　[원도 목차](book/ko/map.md)　·　[저자 후원](https://github.com/Ryuchen/ImageBed/blob/sponsor/SPONSOR.md)
+## 머리말 · 왜 ReAct인가
 
-## 목차
+어느 날 휴대폰에 접수 번호가 뜬 뒤로 아무 소식도 없었습니다. 확인해 보니 담당자는 자기 대화창에 답을 써 두었습니다. 접수 여부만 시험했다면 통과였겠죠. 하지만 제가 기다린 건 답이었습니다.
 
-- [01 · 한 명부터 연결하기](book/ko/01.md)
-- [02 · 보고 체계 만들기](book/ko/02.md)
-- [03 · 역할과 작업 공간](book/ko/03.md)
-- [04 · 메시지 하나에 경로 하나](book/ko/04.md)
-- [05 · 관찰에 따라 다음 행동 바꾸기](book/ko/05.md)
-- [06 · 둘에서 팀으로](book/ko/06.md)
-- [07 · 끊긴 곳에서 재개하기](book/ko/07.md)
-- [08 · 무엇을 기억할까](book/ko/08.md)
-- [09 · 첫 개발 요청 맡기기](book/ko/09.md)
-- [10 · 시작 전에 모델 고르기](book/ko/10.md)
-- [11 · 일곱 업무의 통과 조건](book/ko/11.md)
-- [12 · 반복 실수에서 배우기](book/ko/12.md)
-- [13 · 모두를 멈추지 않는 회의실](book/ko/13.md)
-- [동료 27명](book/ko/team.md)
-- [종이 실습 · 한 건과 여덟 사건](book/ko/case.md)
-- [원도 목차](book/ko/map.md)
-- [참고 자료](book/ko/sources.md)
+혼자 회사를 운영하면 대화창을 일일이 확인할 시간이 없습니다. 그래서 ReAct(Reasoning + Acting)를 택했습니다. 각 담당자가 확인할 목표를 정하고 행동한 다음, 실제 결과를 관찰해 다음 행동을 고릅니다. 발송 기록은 보냈다는 사실만 보여 줍니다. 원래 질문에 맞는 답이 돌아와야 인계가 끝납니다.
 
-### [06-16 · 세 매체](book/ko/06.md)
+### Nexus-OPC가 관찰 결과로 다음 행동을 정하는 방법
 
-![단계 06-16](art/ko-06-16.png)
+각 담당자는 도구의 결과를 보고 다음 행동을 바꿉니다. 역할 간에는 조정자가 답과 근거를 원래 의뢰에 연결합니다. 누구나 관찰하지만 제출물은 다른 담당자가 독립적으로 검토합니다.
 
-세 명부터 시작한다. 가상 매장과 각색한 업무를 쓴다. 화살표는 인계나 점검 순서이고 같은 칸은 병렬 담당자다.
+![N17 목표와 첫 시안을 비교한다. 오른쪽이 Open이면 한 번 수정한다. 근거가 없으면 대기하고 일치하면 독립 검토를 받는다.](art/ko-react.png)
 
-연습, 과거 시험, 일상 운영을 구별한다. 모의 통과가 운영을 보장하지 않는다. 실제 계정을 연결하지 않는다.
+**1 · 먼저 통과 기준을 정한다**　연습 의뢰 N17에는 Open 버튼이 두 개 있습니다. 왼쪽 청구서 버튼은 그대로 두고 오른쪽 영수증 버튼만 View receipt로 바꿉니다. 샤칭은 시작 전부터 두 버튼이 다 보이는 화면을 제출해야 한다는 걸 압니다.
+
+**2 · 관찰 결과로 다음 행동을 고른다**　내보내기는 성공했지만 첫 화면의 오른쪽은 여전히 Open입니다. 이 차이가 관찰 결과입니다. 누구나 자기 결과를 확인합니다. 샤칭은 오른쪽만 고쳐 다시 제출하고 옌진이 원래 조건과 독립적으로 대조합니다. 또 실패하면 사람이 판단합니다. 배포는 별도 승인이 필요합니다.
+
+**3 · 근거가 부족하면 원래 의뢰에서 기다린다**　왼쪽만 보이면 오른쪽이 틀렸다고 단정할 수 없습니다. 빠진 근거를 기록하고 대기 중에는 실행 자리를 내줍니다. 답이 오면 의뢰 번호와 버전, 원래 메시지를 대조하고 일치할 때만 이어갑니다. 재시작 후에는 기록과 수신함부터 확인해 중복 요청을 막습니다.
+
+추론과 행동을 번갈아 하며 관찰에 따라 계획을 바꾸는 것이 ReAct의 핵심입니다. 의뢰 추적과 독립 검토, 한 번의 수정 제한은 이 팀에 추가한 규칙입니다. 일부 흐름은 모의 과제와 제한된 내부 시험으로 확인했습니다. 일상 업무는 사람이 감독합니다.
+
+[ReAct 원 논문](https://arxiv.org/abs/2210.03629) · [판단 흐름도](plates/H72.md) · [인계 사례](plates/S19.md)
+
+## 세 장면으로 보는 책
+
+<table>
+<tr>
+<td width="48%" valign="middle">
+<h3>검토가 끝나면 배포해도 될까?</h3>
+<p>N17 쪽지 여덟 장을 섞어 보세요. 대표의 승인 기록에서 옌진이 검토한 바로 그 화면을 찾을 수 있나요? 승인 기록 사본을 한 장 더 넣고 다시 해 보세요.</p>
+<p><a href="book/ko/case.md">쪽지 여덟 장 따라가기 →</a></p>
+</td>
+<td width="52%" align="center" valign="middle">
+<a href="book/ko/case.md"><img src="art/review.png" alt="작업자와 검토자가 두 시안을 비교하는 모습" width="100%" /></a>
+</td>
+</tr>
+<tr>
+<td width="48%" valign="middle">
+<h3>한 장면을 세 가지로</h3>
+<p>선모가 콘티, 영상, 게임 담당자에게 같은 장면을 맡깁니다. 두 결과물은 통과했습니다. 버전 번호가 빠진 한 건만 돌려보냅니다.</p>
+<p><a href="book/ko/team.md">동료 27명 만나기 →</a> · <a href="book/ko/06.md">업무 분담 보기 →</a></p>
+</td>
+<td width="52%" align="center" valign="middle">
+<a href="book/ko/team.md"><img src="art/B01.png" alt="顾衡 · 총괄" title="顾衡 · 총괄" width="10%" /><img src="art/B02.png" alt="许小满 · 일정 담당" title="许小满 · 일정 담당" width="10%" /><img src="art/B03.png" alt="陆川 · 개인 장부" title="陆川 · 개인 장부" width="10%" /><img src="art/B04.png" alt="安宁 · 알림 담당" title="安宁 · 알림 담당" width="10%" /><img src="art/B05.png" alt="林夏 · 계획 담당" title="林夏 · 계획 담당" width="10%" /><img src="art/B06.png" alt="温知秋 · 보고 검증" title="温知秋 · 보고 검증" width="10%" /><img src="art/B07.png" alt="苏禾 · 집필 보조" title="苏禾 · 집필 보조" width="10%" /><img src="art/B08.png" alt="江远 · 제작 책임자" title="江远 · 제작 책임자" width="10%" /><img src="art/B09.png" alt="宋漾 · 채널 편집" title="宋漾 · 채널 편집" width="10%" /><br />
+<img src="art/B10.png" alt="程野 · 방송 진행" title="程野 · 방송 진행" width="10%" /><img src="art/B11.png" alt="沈墨 · 각색 편집장" title="沈墨 · 각색 편집장" width="10%" /><img src="art/B12.png" alt="唐绘 · 콘티 작가" title="唐绘 · 콘티 작가" width="10%" /><img src="art/B13.png" alt="叶知遥 · 영상 연출" title="叶知遥 · 영상 연출" width="10%" /><img src="art/B14.png" alt="顾游 · 게임 기획" title="顾游 · 게임 기획" width="10%" /><img src="art/B15.png" alt="周北辰 · 제품 책임자" title="周北辰 · 제품 책임자" width="10%" /><img src="art/B16.png" alt="陈思远 · 제안 담당" title="陈思远 · 제안 담당" width="10%" /><img src="art/B17.png" alt="方正 · 납품 검증" title="方正 · 납품 검증" width="10%" /><img src="art/B18.png" alt="沈砚 · 개발 배정" title="沈砚 · 개발 배정" width="10%" /><br />
+<img src="art/B19.png" alt="许言 · 작업 접수" title="许言 · 작업 접수" width="10%" /><img src="art/B20.png" alt="夏晴 · 화면 개발" title="夏晴 · 화면 개발" width="10%" /><img src="art/B21.png" alt="韩磊 · 서버 개발" title="韩磊 · 서버 개발" width="10%" /><img src="art/B22.png" alt="严谨 · 독립 테스트" title="严谨 · 독립 테스트" width="10%" /><img src="art/B23.png" alt="赵安 · 배포 준비" title="赵安 · 배포 준비" width="10%" /><img src="art/B24.png" alt="抹茶 · 매장 총괄" title="抹茶 · 매장 총괄" width="10%" /><img src="art/B25.png" alt="桃桃 · 북점 상담" title="桃桃 · 북점 상담" width="10%" /><img src="art/B26.png" alt="岚姐 · 남점 상담" title="岚姐 · 남점 상담" width="10%" /><img src="art/B27.png" alt="钱静 · 장부 검증" title="钱静 · 장부 검증" width="10%" /></a>
+</td>
+</tr>
+<tr>
+<td width="48%" valign="middle">
+<h3>ReAct 실습 · 다시 나타난 열쇠</h3>
+<p>주인공이 건넨 열쇠가 다음 페이지에서도 손에 들려 있습니다. 탕후이가 찾은 두 소품 목록이 서로 다릅니다. 누구에게 어떤 답을 받아야 다시 그릴 수 있을까요?</p>
+<p><a href="book/ko/05.md">5장 읽기 →</a> · <a href="plates/S19.md">10단계 흐름 보기 →</a></p>
+</td>
+<td width="52%" align="center" valign="middle">
+<a href="art/ko-05-2.png"><img src="art/ko-05-2.png" alt="행동과 관찰 · 해당 컷만 내보내고 번호와 소품 상태를 기록한다." width="100%" /></a><br />
+<a href="art/ko-05-3.png"><img src="art/ko-05-3.png" alt="자리 반납 · 표가 다르면 기준 버전을 묻고 그 쪽만 보류한다." width="100%" /></a><br />
+<a href="art/ko-05-4.png"><img src="art/ko-05-4.png" alt="독립 검수 · 셋째 컷만 고치고 원전과 수정본을 대조한 뒤 제작 책임자가 확인한다." width="100%" /></a>
+</td>
+</tr>
+</table>
+
+## 읽는 순서
+
+각 단계마다 그림과 할 일, 확인 방법이 있습니다. N17은 펜 한 자루와 종이 여덟 장으로 시작할 수 있습니다.
+
+| 학습 목표 | 목차 |
+| --- | --- |
+| **첫 팀 꾸리기** | [01 · 한 명부터 연결하기](book/ko/01.md)<br />[02 · 보고 체계 만들기](book/ko/02.md)<br />[03 · 역할과 작업 공간](book/ko/03.md) |
+| **맡긴 일의 답 받기** | [04 · 메시지 하나에 경로 하나](book/ko/04.md)<br />[05 · 관찰에 따라 다음 행동 바꾸기](book/ko/05.md)<br />[06 · 둘에서 팀으로](book/ko/06.md) |
+| **멈춘 지점부터 이어 가기** | [07 · 끊긴 곳에서 재개하기](book/ko/07.md)<br />[08 · 무엇을 기억할까](book/ko/08.md)<br />[09 · 첫 개발 요청 맡기기](book/ko/09.md)<br />[10 · 시작 전에 모델 고르기](book/ko/10.md) |
+| **팀의 일하는 방식 개선하기** | [11 · 일곱 업무의 통과 조건](book/ko/11.md)<br />[12 · 반복 실수에서 배우기](book/ko/12.md)<br />[13 · 모두를 멈추지 않는 회의실](book/ko/13.md) |
+
+## 도해와 참고 자료
+
+설계도 83개와 사례 54개를 모았습니다. 초기 설계와 수정안의 중국어 표기를 유지했습니다. 역할과 업무 상황은 실습에 맞게 각색했습니다.
+
+[도해 모음 보기](book/ko/map.md) · [참고 자료](book/ko/sources.md) · [변경 기록](CHANGELOG.md)
 
 ---
 
-© 2026 Ryuchen · [All rights reserved](LICENSE) · [변경 기록](CHANGELOG.md)
+<p align="center">지은이 <a href="https://github.com/Ryuchen">Ryuchen</a> &nbsp;·&nbsp; <a href="https://github.com/Ryuchen/ImageBed/blob/sponsor/SPONSOR.md">저자 후원 ↗</a></p>
 
-열람용이다. 법령 및 GitHub 약관이 허용하는 범위를 제외하고 전재, 각색, 번역 및 재배포에는 서면 허락이 필요하다.
+<p align="center"><sub>© 2026 Ryuchen · <a href="LICENSE">권리 안내</a><br />열람용이다. 법령 및 GitHub 약관이 허용하는 범위를 제외하고 전재, 각색, 번역 및 재배포에는 서면 허락이 필요하다.</sub></p>

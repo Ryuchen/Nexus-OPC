@@ -1,47 +1,95 @@
-[简体中文](README.zh-CN.md) · [English](README.md) · **日本語** · [한국어](README.ko.md)
+<h1 align="center"><img src="art/B01.png" alt="" width="48" valign="middle" /> Nexus-OPC</h1>
 
-# Nexus-OPC
+<p align="center"><samp>全 13 章 · 97 の手順 · 54 の事例</samp><br /><sub><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <strong>日本語</strong> · <a href="README.ko.md">한국어</a></sub></p>
 
-**一人会社の実践ガイド**　·　Ryuchen
+<h2 align="center">ひとりの会社と 27 人の AI</h2>
 
-![Nexus-OPC](art/studio.png)
+<p align="center">Ryuchen による図解ガイド。最初の依頼から第三者の確認までを追い、誰に何を任せ、どこで自分が決めるかを学びます。</p>
 
-アシスタントに質問を頼んだのに届いたのは受付番号だけ。答えはどこで消えたのか。返信を追い、分担、検証、再開までを組み立てる。
+<h3 align="center"><a href="book/ja/01.md"><ins>第 1 章から読む →</ins></a> &nbsp;·&nbsp; <a href="book/ja/case.md"><ins>紙で N17 を試す →</ins></a></h3>
 
-全 13 章、97 手順。各手順に図、実践、確認条件を用意した。[唐绘の修正例](plates/S19.md)で、根拠が足りないときに誰が待ち、誰が答えるかを追う。
+<p align="center"><a href="book/ja/01.md"><img src="art/studio.png" alt="夜のスタジオで、経営者と AI の仲間が一枚のオレンジ色の依頼票を追う" width="960" /></a></p>
 
-[読み始める](book/ja/01.md)　·　[27 人の仲間](book/ja/team.md)　·　[原図索引](book/ja/map.md)　·　[著者を支援](https://github.com/Ryuchen/ImageBed/blob/sponsor/SPONSOR.md)
+## はじめに · なぜ ReAct なのか
 
-## 目次
+ある日、スマホに受付番号が届いたきり、返事がありませんでした。調べてみると、担当者は自分のチャットに回答を書いていました。受付だけを確認するテストなら合格です。でも、私が待っていたのはその回答でした。
 
-- [01 · 一人を動かす](book/ja/01.md)
-- [02 · 報告の木を作る](book/ja/02.md)
-- [03 · 役割を作業場に置く](book/ja/03.md)
-- [04 · 一通に一経路](book/ja/04.md)
-- [05 · 観察で次の行動を変える](book/ja/05.md)
-- [06 · 二人から全員へ](book/ja/06.md)
-- [07 · 切断後の再開](book/ja/07.md)
-- [08 · 何を記憶するか](book/ja/08.md)
-- [09 · 初めての開発依頼](book/ja/09.md)
-- [10 · 着手前にモデルを選ぶ](book/ja/10.md)
-- [11 · 七つの業務試験](book/ja/11.md)
-- [12 · 繰り返す間違いから学ぶ](book/ja/12.md)
-- [13 · 全員を止めない会議室](book/ja/13.md)
-- [27 人の仲間](book/ja/team.md)
-- [紙上演習 · 一件と八つの出来事](book/ja/case.md)
-- [原図索引](book/ja/map.md)
-- [出典](book/ja/sources.md)
+一人で会社を営むと、すべてのチャットを見回る時間はありません。そこで ReAct（Reasoning + Acting）を採用しました。各担当が確かめることを決め、行動し、結果を観察して次の一手を選びます。送信記録で分かるのは送ったことまで。元の質問に対応する返事が届いて、引き継ぎが完了します。
 
-### [06-16 · 三媒体](book/ja/06.md)
+### Nexus-OPC が観察結果を次の行動に結びつける仕組み
 
-![手順 06-16](art/ja-06-16.png)
+各担当はツールの結果を読んで次の行動を変えます。担当をまたぐときは、調整役が返答と証拠を元の依頼にひも付けます。観察は全員が行い、提出物の検証は別の担当が受け持ちます。
 
-三人で始める。名前は作中の呼称で、業務と店は脚色した。矢印は引き継ぎや確認の順。同じ枠は並行作業を表す。
+![N17 で目標と初稿を比較。右が Open のままなら一回修正。証拠不足なら待機し、一致したら独立確認へ。](art/ja-react.png)
 
-演習、過去の試験、日常運用を区別する。試験成功だけで本稼働は保証できない。本書は実在のアカウントに接続しない。
+**1 · 先に合格条件を決める**　練習用の依頼 N17 には Open が二つあります。左の請求書はそのまま、右の領収書だけを View receipt に変えます。夏晴は作業前から、両方が写った画面を提出する必要があると分かります。
+
+**2 · 結果に応じて次の手を選ぶ**　書き出しは成功しても、初稿の右は Open のままです。これが観察結果です。各担当が自分の作業結果を確かめます。夏晴は右だけを直して再提出し、严谨が元の条件と照合します。再び不合格なら人に判断を委ねます。公開には別途承認が必要です。
+
+**3 · 証拠が足りなければ元の依頼で待つ**　左しか写っていなければ、右が誤っているかは判断できません。足りない証拠を記録し、待つ間は実行枠を空けます。返信が届いたら依頼番号、版、元のメッセージを照合し、一致したときだけ再開します。再起動後は台帳と受信箱を確認して二重依頼を防ぎます。
+
+推論と行動を交互に行い、観察に応じて計画を変えるのが ReAct の核です。依頼の追跡、独立確認、修正一回の上限はこのチームで加えたルールです。一部の手順を模擬試験と限定的な内部試験で確認しました。日常業務は人が監督します。
+
+[ReAct 原論文](https://arxiv.org/abs/2210.03629) · [判断の流れ](plates/H72.md) · [引き継ぎ事例](plates/S19.md)
+
+## 三つの場面から読む
+
+<table>
+<tr>
+<td width="48%" valign="middle">
+<h3>確認が済めば公開できる？</h3>
+<p>N17 のメモ 8 枚を混ぜます。経営者が承認した記録から、严谨が確認した画像を特定できますか。承認記録のコピーを一枚加えて、もう一度試してみましょう。</p>
+<p><a href="book/ja/case.md">8 枚のメモを追う →</a></p>
+</td>
+<td width="52%" align="center" valign="middle">
+<a href="book/ja/case.md"><img src="art/review.png" alt="作成者と確認者が二つの案を見比べる" width="100%" /></a>
+</td>
+</tr>
+<tr>
+<td width="48%" valign="middle">
+<h3>一つの場面から三つの作品へ</h3>
+<p>沈墨が絵コンテ、映像、ゲームの担当者に同じ場面を渡します。二案は合格。版番号が抜けた一案だけを差し戻します。</p>
+<p><a href="book/ja/team.md">27 人の役割を見る →</a> · <a href="book/ja/06.md">分担を見る →</a></p>
+</td>
+<td width="52%" align="center" valign="middle">
+<a href="book/ja/team.md"><img src="art/B01.png" alt="顾衡 · 総合窓口" title="顾衡 · 総合窓口" width="10%" /><img src="art/B02.png" alt="许小满 · 日程担当" title="许小满 · 日程担当" width="10%" /><img src="art/B03.png" alt="陆川 · 個人出納" title="陆川 · 個人出納" width="10%" /><img src="art/B04.png" alt="安宁 · リマインダー担当" title="安宁 · リマインダー担当" width="10%" /><img src="art/B05.png" alt="林夏 · 習慣記録" title="林夏 · 習慣記録" width="10%" /><img src="art/B06.png" alt="温知秋 · 報告の照合" title="温知秋 · 報告の照合" width="10%" /><img src="art/B07.png" alt="苏禾 · 執筆補助" title="苏禾 · 執筆補助" width="10%" /><img src="art/B08.png" alt="江远 · 制作責任者" title="江远 · 制作責任者" width="10%" /><img src="art/B09.png" alt="宋漾 · 配信担当" title="宋漾 · 配信担当" width="10%" /><br />
+<img src="art/B10.png" alt="程野 · 番組進行" title="程野 · 番組進行" width="10%" /><img src="art/B11.png" alt="沈墨 · 翻案編集長" title="沈墨 · 翻案編集長" width="10%" /><img src="art/B12.png" alt="唐绘 · 絵コンテ担当" title="唐绘 · 絵コンテ担当" width="10%" /><img src="art/B13.png" alt="叶知遥 · 映像演出" title="叶知遥 · 映像演出" width="10%" /><img src="art/B14.png" alt="顾游 · ゲーム設計" title="顾游 · ゲーム設計" width="10%" /><img src="art/B15.png" alt="周北辰 · 製品責任者" title="周北辰 · 製品責任者" width="10%" /><img src="art/B16.png" alt="陈思远 · 提案担当" title="陈思远 · 提案担当" width="10%" /><img src="art/B17.png" alt="方正 · 納品検証" title="方正 · 納品検証" width="10%" /><img src="art/B18.png" alt="沈砚 · 開発指揮" title="沈砚 · 開発指揮" width="10%" /><br />
+<img src="art/B19.png" alt="许言 · 依頼受付" title="许言 · 依頼受付" width="10%" /><img src="art/B20.png" alt="夏晴 · 画面実装" title="夏晴 · 画面実装" width="10%" /><img src="art/B21.png" alt="韩磊 · サービス実装" title="韩磊 · サービス実装" width="10%" /><img src="art/B22.png" alt="严谨 · 独立テスト" title="严谨 · 独立テスト" width="10%" /><img src="art/B23.png" alt="赵安 · 公開準備" title="赵安 · 公開準備" width="10%" /><img src="art/B24.png" alt="抹茶 · 店舗統括" title="抹茶 · 店舗統括" width="10%" /><img src="art/B25.png" alt="桃桃 · 北店窓口" title="桃桃 · 北店窓口" width="10%" /><img src="art/B26.png" alt="岚姐 · 南店窓口" title="岚姐 · 南店窓口" width="10%" /><img src="art/B27.png" alt="钱静 · 帳簿照合" title="钱静 · 帳簿照合" width="10%" /></a>
+</td>
+</tr>
+<tr>
+<td width="48%" valign="middle">
+<h3>ReAct の実践 · 手放したはずの鍵</h3>
+<p>前のページで渡した鍵が、次のページでも主人公の手にあります。唐绘が見つけた二つの小道具表は食い違っています。誰に何を聞けば作業に戻れるでしょうか。</p>
+<p><a href="book/ja/05.md">第 5 章を読む →</a> · <a href="plates/S19.md">図で 10 手順を追う →</a></p>
+</td>
+<td width="52%" align="center" valign="middle">
+<a href="art/ja-05-2.png"><img src="art/ja-05-2.png" alt="行動と観察 · 対象のコマだけを書き出し、番号と道具を記す。" width="100%" /></a><br />
+<a href="art/ja-05-3.png"><img src="art/ja-05-3.png" alt="席を空ける · 表が食い違ったら正本を尋ね、このページを保留する。" width="100%" /></a><br />
+<a href="art/ja-05-4.png"><img src="art/ja-05-4.png" alt="独立検証 · 三コマ目だけ直し、原作と修正版を照合して制作責任者に返す。" width="100%" /></a>
+</td>
+</tr>
+</table>
+
+## 読み進め方
+
+各手順に図、実践課題、確認方法があります。N17 はペンと紙切れ 8 枚で試せます。
+
+| 取り組むこと | 目次 |
+| --- | --- |
+| **最初のチームをつくる** | [01 · 一人を動かす](book/ja/01.md)<br />[02 · 報告の木を作る](book/ja/02.md)<br />[03 · 役割を作業場に置く](book/ja/03.md) |
+| **依頼から返信までを追う** | [04 · 一通に一経路](book/ja/04.md)<br />[05 · 観察で次の行動を変える](book/ja/05.md)<br />[06 · 二人から全員へ](book/ja/06.md) |
+| **中断しても仕事を引き継ぐ** | [07 · 切断後の再開](book/ja/07.md)<br />[08 · 何を記憶するか](book/ja/08.md)<br />[09 · 初めての開発依頼](book/ja/09.md)<br />[10 · 着手前にモデルを選ぶ](book/ja/10.md) |
+| **チームの働き方を見直す** | [11 · 七つの業務試験](book/ja/11.md)<br />[12 · 繰り返す間違いから学ぶ](book/ja/12.md)<br />[13 · 全員を止めない会議室](book/ja/13.md) |
+
+## 図録と資料
+
+図録には設計図 83 点と事例 54 件を収録。初期案と改訂案を中国語の表記で残しました。役割と業務内容は演習用に再構成しています。
+
+[図録を開く](book/ja/map.md) · [出典](book/ja/sources.md) · [更新履歴](CHANGELOG.md)
 
 ---
 
-© 2026 Ryuchen · [All rights reserved](LICENSE) · [更新履歴](CHANGELOG.md)
+<p align="center">著者 <a href="https://github.com/Ryuchen">Ryuchen</a> &nbsp;·&nbsp; <a href="https://github.com/Ryuchen/ImageBed/blob/sponsor/SPONSOR.md">著者を支援 ↗</a></p>
 
-閲覧用。法令および GitHub の規約で認められる範囲を除き、転載、翻案、翻訳、再配布には書面の許可が必要。
+<p align="center"><sub>© 2026 Ryuchen · <a href="LICENSE">権利表記</a><br />閲覧用。法令および GitHub の規約で認められる範囲を除き、転載、翻案、翻訳、再配布には書面の許可が必要。</sub></p>

@@ -1,47 +1,95 @@
-[简体中文](README.zh-CN.md) · **English** · [日本語](README.ja.md) · [한국어](README.ko.md)
+<h1 align="center"><img src="art/B01.png" alt="" width="48" valign="middle" /> Nexus-OPC</h1>
 
-# Nexus-OPC
+<p align="center"><samp>13 chapters · 97 hands-on steps · 54 cases</samp><br /><sub><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></sub></p>
 
-**A field guide to running a one-person company**　·　Ryuchen
+<h2 align="center">One founder, 27 AI teammates</h2>
 
-![Nexus-OPC](art/studio.png)
+<p align="center">Ryuchen’s illustrated guide to running a one-person company. Follow a task from the first request to independent review, and see which decisions stay with you.</p>
 
-You asked your assistant a question. Your phone lit up with a ticket number. Where did the answer go? Follow the missing reply and build a team that can hand work over, check the result and recover after a failure.
+<h3 align="center"><a href="book/en/01.md"><ins>Start reading →</ins></a> &nbsp;·&nbsp; <a href="book/en/case.md"><ins>Try the N17 paper exercise →</ins></a></h3>
 
-Each of the 97 steps across 13 chapters pairs a diagram with an action and a test. Try [Tang Hui’s revision](plates/S19.md) to see who waits and who answers when evidence is missing.
+<p align="center"><a href="book/en/01.md"><img src="art/studio.png" alt="A founder and AI teammates follow an orange ticket through a pixel-art studio at night" width="960" /></a></p>
 
-[Start reading](book/en/01.md)　·　[Meet the 27](book/en/team.md)　·　[Plate index](book/en/map.md)　·　[Support the author](https://github.com/Ryuchen/ImageBed/blob/sponsor/SPONSOR.md)
+## Preface · Why ReAct?
 
-## Contents
+Once, I got a ticket number on my phone and then silence. I found the answer sitting in a teammate’s own chat. If I’d tested only whether someone took the job, I would have called that a success. I was still waiting for the answer.
 
-- [01 · Get one assistant working](book/en/01.md)
-- [02 · Build the reporting tree](book/en/02.md)
-- [03 · Give each role a contract](book/en/03.md)
-- [04 · One message, one route](book/en/04.md)
-- [05 · Let evidence change the next move](book/en/05.md)
-- [06 · From two people to a team](book/en/06.md)
-- [07 · Resume after an interruption](book/en/07.md)
-- [08 · What deserves a memory](book/en/08.md)
-- [09 · Route the first engineering order](book/en/09.md)
-- [10 · Choose the model before work starts](book/en/10.md)
-- [11 · Seven pilots, seven exit tests](book/en/11.md)
-- [12 · Learn from a repeated mistake](book/en/12.md)
-- [13 · A meeting room that can fail safely](book/en/13.md)
-- [Meet the 27](book/en/team.md)
-- [Paper lab · One ticket, eight events](book/en/case.md)
-- [Plate index](book/en/map.md)
-- [References](book/en/sources.md)
+When you run a company on your own, you have little time to check every chat. I chose ReAct (Reasoning + Acting) so each assistant could decide what to verify, act, observe the result and use it to choose the next move. A send receipt tells you a message went out. A reply tied to the original question tells you the answer came back.
 
-### [06-16 · Three adaptations](book/en/06.md)
+### How Nexus-OPC turns observations into decisions
 
-![Step 06-16](art/en-06-16.png)
+Within a role, the agent uses tool results to revise its next move. Across roles, the dispatcher links a reply and its evidence to the original request. Everyone observes. A different person verifies the work.
 
-Start with three people. The cast uses editorial names, adapted duties and fictional shops. Follow the arrows for handoffs or checks. Shared boxes show parallel contributors.
+![N17 compares the target with the first draft. Open on the right triggers one correction. Missing evidence pauses work. A match goes to independent review.](art/en-react.png)
 
-Distinguish exercises, historical trials and everyday operation. Passing a lab test does not establish operational readiness. The book connects to no accounts.
+**1 · Set the test**　Take N17. Both buttons say Open. The invoice button on the left must stay the same. The receipt button on the right should say View receipt. Before editing, Xia Qing knows her evidence must show both buttons.
+
+**2 · Let the result decide**　The first export succeeds. The screenshot shows Open on the right. That observation changes the plan. Xia Qing corrects the right label and submits a new image. Yan Jin checks both labels independently. A second failure goes to a human. Publishing still needs separate approval.
+
+**3 · Wait on the original request**　If the image shows only the left button, we can’t tell whether the right one is wrong. The system records the missing evidence and frees the worker slot. A new reply triggers a check of the ticket, revision and original message. Only a match resumes work. After a restart, the system checks the ledger and inbox before considering another send.
+
+ReAct interleaves reasoning and action, using observations to revise the plan. I added ticket tracking, independent review and a one-revision limit for this team. We’ve tested parts of the design in simulations and limited internal trials. People still oversee day-to-day operations.
+
+[ReAct paper](https://arxiv.org/abs/2210.03629) · [Decision flow](plates/H72.md) · [Handoffs](plates/S19.md)
+
+## Inside the book
+
+<table>
+<tr>
+<td width="48%" valign="middle">
+<h3>Who can approve a release?</h3>
+<p>Shuffle the eight slips from N17. Can you trace the owner’s approval back to the exact screenshot Yan Jin reviewed? Now add a duplicate approval and try again.</p>
+<p><a href="book/en/case.md">Follow all eight slips →</a></p>
+</td>
+<td width="52%" align="center" valign="middle">
+<a href="book/en/case.md"><img src="art/review.png" alt="A maker and a reviewer compare two drafts" width="100%" /></a>
+</td>
+</tr>
+<tr>
+<td width="48%" valign="middle">
+<h3>One scene, three assignments</h3>
+<p>Shen Mo assigns one scene to a storyboard artist, a sequence director and a game designer. Two drafts pass. Only the one missing a version number goes back.</p>
+<p><a href="book/en/team.md">Meet the team →</a> · <a href="book/en/06.md">See the handoff →</a></p>
+</td>
+<td width="52%" align="center" valign="middle">
+<a href="book/en/team.md"><img src="art/B01.png" alt="Gu Heng · Coordinator" title="Gu Heng · Coordinator" width="10%" /><img src="art/B02.png" alt="Xu Xiaoman · Calendar editor" title="Xu Xiaoman · Calendar editor" width="10%" /><img src="art/B03.png" alt="Lu Chuan · Personal accounts" title="Lu Chuan · Personal accounts" width="10%" /><img src="art/B04.png" alt="An Ning · Reminder editor" title="An Ning · Reminder editor" width="10%" /><img src="art/B05.png" alt="Lin Xia · Routine planner" title="Lin Xia · Routine planner" width="10%" /><img src="art/B06.png" alt="Wen Zhiqiu · Briefing editor" title="Wen Zhiqiu · Briefing editor" width="10%" /><img src="art/B07.png" alt="Su He · Writing assistant" title="Su He · Writing assistant" width="10%" /><img src="art/B08.png" alt="Jiang Yuan · Studio lead" title="Jiang Yuan · Studio lead" width="10%" /><img src="art/B09.png" alt="Song Yang · Channel editor" title="Song Yang · Channel editor" width="10%" /><br />
+<img src="art/B10.png" alt="Cheng Ye · Show producer" title="Cheng Ye · Show producer" width="10%" /><img src="art/B11.png" alt="Shen Mo · Adaptation editor" title="Shen Mo · Adaptation editor" width="10%" /><img src="art/B12.png" alt="Tang Hui · Storyboard artist" title="Tang Hui · Storyboard artist" width="10%" /><img src="art/B13.png" alt="Ye Zhiyao · Sequence director" title="Ye Zhiyao · Sequence director" width="10%" /><img src="art/B14.png" alt="Gu You · Game designer" title="Gu You · Game designer" width="10%" /><img src="art/B15.png" alt="Zhou Beichen · Product lead" title="Zhou Beichen · Product lead" width="10%" /><img src="art/B16.png" alt="Chen Siyuan · Solution adviser" title="Chen Siyuan · Solution adviser" width="10%" /><img src="art/B17.png" alt="Fang Zheng · Delivery verifier" title="Fang Zheng · Delivery verifier" width="10%" /><img src="art/B18.png" alt="Shen Yan · Engineering lead" title="Shen Yan · Engineering lead" width="10%" /><br />
+<img src="art/B19.png" alt="Xu Yan · Intake editor" title="Xu Yan · Intake editor" width="10%" /><img src="art/B20.png" alt="Xia Qing · Frontend engineer" title="Xia Qing · Frontend engineer" width="10%" /><img src="art/B21.png" alt="Han Lei · Backend engineer" title="Han Lei · Backend engineer" width="10%" /><img src="art/B22.png" alt="Yan Jin · Independent QA" title="Yan Jin · Independent QA" width="10%" /><img src="art/B23.png" alt="Zhao An · Release planner" title="Zhao An · Release planner" width="10%" /><img src="art/B24.png" alt="Mocha · Shop supervisor" title="Mocha · Shop supervisor" width="10%" /><img src="art/B25.png" alt="Taotao · North desk" title="Taotao · North desk" width="10%" /><img src="art/B26.png" alt="Lan · South desk" title="Lan · South desk" width="10%" /><img src="art/B27.png" alt="Qian Jing · Ledger reviewer" title="Qian Jing · Ledger reviewer" width="10%" /></a>
+</td>
+</tr>
+<tr>
+<td width="48%" valign="middle">
+<h3>ReAct in practice · The key that came back</h3>
+<p>The hero hands over a key. On the next page it’s still in his hand. Tang Hui finds two conflicting prop lists. Whose answer would let her resume drawing?</p>
+<p><a href="book/en/05.md">Read chapter 5 →</a> · <a href="plates/S19.md">Trace 10 steps →</a></p>
+</td>
+<td width="52%" align="center" valign="middle">
+<a href="art/en-05-2.png"><img src="art/en-05-2.png" alt="Act and observe · Export the suspect panel. Record the panel number and prop state." width="100%" /></a><br />
+<a href="art/en-05-3.png"><img src="art/en-05-3.png" alt="Wait without holding a slot · Two sheets disagree. Ask which edition controls and park the page." width="100%" /></a><br />
+<a href="art/en-05-4.png"><img src="art/en-05-4.png" alt="Independent review · Repair only panel three. Compare the revision to the source before studio acceptance." width="100%" /></a>
+</td>
+</tr>
+</table>
+
+## Reading guide
+
+Every step pairs a diagram with a task and a way to check your work. For N17, all you need is a pen and eight slips of paper.
+
+| Your goal | Contents |
+| --- | --- |
+| **Build your first team** | [01 · Get one assistant working](book/en/01.md)<br />[02 · Build the reporting tree](book/en/02.md)<br />[03 · Give each role a contract](book/en/03.md) |
+| **Get an answer back** | [04 · One message, one route](book/en/04.md)<br />[05 · Let evidence change the next move](book/en/05.md)<br />[06 · From two people to a team](book/en/06.md) |
+| **Keep work moving** | [07 · Resume after an interruption](book/en/07.md)<br />[08 · What deserves a memory](book/en/08.md)<br />[09 · Route the first engineering order](book/en/09.md)<br />[10 · Choose the model before work starts](book/en/10.md) |
+| **Improve the way the team works** | [11 · Seven pilots, seven exit tests](book/en/11.md)<br />[12 · Learn from a repeated mistake](book/en/12.md)<br />[13 · A meeting room that can fail safely](book/en/13.md) |
+
+## Atlas and references
+
+The atlas collects 83 design sketches and 54 cases with the original Chinese labels. It includes early proposals and later revisions. Roles and scenarios have been adapted for the book.
+
+[Browse the atlas](book/en/map.md) · [References](book/en/sources.md) · [Changelog](CHANGELOG.md)
 
 ---
 
-© 2026 Ryuchen · [All rights reserved](LICENSE) · [Changelog](CHANGELOG.md)
+<p align="center">By <a href="https://github.com/Ryuchen">Ryuchen</a> &nbsp;·&nbsp; <a href="https://github.com/Ryuchen/ImageBed/blob/sponsor/SPONSOR.md">Support the author ↗</a></p>
 
-Reading edition. Apart from rights under applicable law and GitHub’s terms, republication, adaptation, translation and redistribution require written permission.
+<p align="center"><sub>© 2026 Ryuchen · <a href="LICENSE">Rights notice</a><br />Reading edition. Apart from rights under applicable law and GitHub’s terms, republication, adaptation, translation and redistribution require written permission.</sub></p>
