@@ -108,15 +108,22 @@ PostgreSQL 保存工单、事件和已审核的知识。Redis 只传递唤醒用
 
 **开源计划**　系统仍在持续迭代，代码目前未公开。发布前还需要在全新环境中验证安装和运行。开源范围、时间和软件许可会另行公布。书稿和插图继续适用现有的[权利声明](LICENSE)。
 
+## 特别感谢
+
+我在这五个项目的基础上搭建了整套 Nexus-OPC。感谢每一位参与开发和维护的人。
+
+- 我用 [OpenAI Codex](https://openai.com/codex/) 和 [Google Antigravity](https://antigravity.google/) 推敲架构、编写代码和调试系统。
+- [DeepSeek](https://www.deepseek.com/) 为智能体提供推理能力，让它们能根据执行结果决定下一步。
+- 我在 [Orca](https://github.com/stablyai/orca) 里为 27 个岗位建立独立会话，让它们相互派工、交接和回报。
+- 我通过 [AstrBot](https://github.com/AstrBotDevs/AstrBot) 把团队接入微信，在手机上交办任务、回答问题、接收结果。
+
+*我没有收到这五个项目或其团队的任何赞助。*
+
 ## 图册与资料
 
 图册收录 83 张历史架构图和 54 个协作案例，保留中文标注。早期方案与后续修正一并收录，岗位与业务情境已为教学改写。
 
 [浏览图册](book/zh/map.md) · [资料与出处](book/zh/sources.md) · [修订记录](CHANGELOG.md)
-
-## 特别感谢
-
-感谢 [OpenAI Codex](https://openai.com/codex/)、[Google Antigravity](https://antigravity.google/) 和 [DeepSeek](https://www.deepseek.com/)。从推敲第一张架构图，到写代码、查找丢失的回件、重演故障，它们陪我把这套想法一步步做成了能运行的系统。
 
 ---
 

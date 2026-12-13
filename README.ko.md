@@ -108,19 +108,26 @@ PostgreSQL에 의뢰, 이벤트, 승인된 지식을 저장합니다. Redis는 �
 
 **오픈 소스 공개 계획**　시스템은 계속 개선하고 있으며 코드는 아직 비공개입니다. 공개 전 새 환경에서 설치와 실행을 검증해야 합니다. 공개 범위와 일정, 소프트웨어 라이선스는 따로 알리겠습니다. 책과 삽화에는 기존 [권리 안내](LICENSE)가 계속 적용됩니다.
 
+## 감사의 글
+
+저는 이 다섯 프로젝트를 기반으로 Nexus-OPC 시스템 전체를 구축했습니다. 개발과 유지보수에 힘써 주신 모든 분께 감사드립니다.
+
+- [OpenAI Codex](https://openai.com/codex/)와 [Google Antigravity](https://antigravity.google/)를 사용해 아키텍처를 설계하고 코드를 작성하며 시스템을 디버깅합니다.
+- [DeepSeek](https://www.deepseek.com/)은 에이전트가 실행 결과를 해석하고 다음 행동을 결정하는 데 필요한 추론을 담당합니다.
+- [Orca](https://github.com/stablyai/orca)에서 27개 역할마다 별도의 대화를 마련해 에이전트끼리 업무를 배정하고 인계하며 결과를 보고할 수 있게 했습니다.
+- [AstrBot](https://github.com/AstrBotDevs/AstrBot)으로 팀을 위챗에 연결해 휴대폰에서 업무를 맡기고 질문에 답하며 결과를 받습니다.
+
+*저는 이 다섯 프로젝트나 각 개발팀으로부터 후원을 받지 않았습니다.*
+
 ## 도해와 참고 자료
 
 설계도 83개와 사례 54개를 모았습니다. 초기 설계와 수정안의 중국어 표기를 유지했습니다. 역할과 업무 상황은 실습에 맞게 각색했습니다.
 
 [도해 모음 보기](book/ko/map.md) · [참고 자료](book/ko/sources.md) · [변경 기록](CHANGELOG.md)
 
-## 감사의 글
-
-첫 설계도를 다듬고 코드를 작성하는 일부터 누락된 답변을 추적하고 장애를 재현하는 일까지, 아이디어를 작동하는 시스템으로 만드는 데 도움을 준 [OpenAI Codex](https://openai.com/codex/), [Google Antigravity](https://antigravity.google/), [DeepSeek](https://www.deepseek.com/)에 감사드립니다.
-
 ---
 
-<h2 align="center">저자 후원하기</h2>
+<h2 align="center">저자 응원하기</h2>
 
 <p align="center">이 책이 도움이 되었다면 <a href="https://github.com/Ryuchen">Ryuchen</a>에게 커피 한 잔을 선물해 주세요.</p>
 

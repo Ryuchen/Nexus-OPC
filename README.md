@@ -108,19 +108,26 @@ The next test is a small, reversible change. I’ll follow it from scoping and a
 
 **Open-source plans**　I’m continuing to develop the software privately. I still need to verify that it installs and runs in a clean environment. I’ll announce the release scope, timing and software license separately. The existing [Rights notice](LICENSE) still applies to the book and illustrations.
 
+## Acknowledgments
+
+I built the entire Nexus-OPC system on these five projects. I’m grateful to everyone who builds and maintains them.
+
+- I use [OpenAI Codex](https://openai.com/codex/) and [Google Antigravity](https://antigravity.google/) to design the architecture, write code and debug the system.
+- [DeepSeek](https://www.deepseek.com/) powers the agents’ reasoning as they interpret results and decide what to do next.
+- In [Orca](https://github.com/stablyai/orca), I gave each of the 27 roles its own conversation so agents can delegate tasks, hand off work and report back.
+- I use [AstrBot](https://github.com/AstrBotDevs/AstrBot) to connect the team to WeChat so I can assign work, answer questions and receive results on my phone.
+
+*I received no sponsorship from these five projects or their teams.*
+
 ## Atlas and references
 
 The atlas collects 83 design sketches and 54 cases with the original Chinese labels. It includes early proposals and later revisions. Roles and scenarios have been adapted for the book.
 
 [Browse the atlas](book/en/map.md) · [References](book/en/sources.md) · [Changelog](CHANGELOG.md)
 
-## Acknowledgments
-
-My thanks to [OpenAI Codex](https://openai.com/codex/), [Google Antigravity](https://antigravity.google/) and [DeepSeek](https://www.deepseek.com/) for helping me turn early sketches into a working system, write code, trace missing replies and replay failures.
-
 ---
 
-<h2 align="center">Sponsor Ryuchen</h2>
+<h2 align="center">Support the author</h2>
 
 <p align="center">If this guide helped you build your team, you can buy <a href="https://github.com/Ryuchen">Ryuchen</a> a coffee.</p>
 

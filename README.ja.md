@@ -108,15 +108,22 @@ WeChat の送受信には [AstrBot](https://github.com/AstrBotDevs/AstrBot) を�
 
 **オープンソース化の予定**　システムは現在も改良中で、コードはまだ非公開です。公開前に新しい環境でのインストールと動作を確認する必要があります。公開範囲、時期、ソフトウェアライセンスは別途お知らせします。本文と挿絵には引き続き現行の[権利表記](LICENSE)が適用されます。
 
+## 謝辞
+
+私はこの五つのプロジェクトを土台に、Nexus-OPC のシステム全体を構築しました。開発と保守に携わるすべての方に感謝します。
+
+- [OpenAI Codex](https://openai.com/codex/) と [Google Antigravity](https://antigravity.google/) を使って、設計を練り、コードを書き、システムをデバッグしています。
+- [DeepSeek](https://www.deepseek.com/) がエージェントの推論を支え、実行結果に応じて次の行動を選べるようにしています。
+- [Orca](https://github.com/stablyai/orca) で 27 の役割ごとに専用の会話を用意し、仕事の割り当て、引き継ぎ、報告ができるようにしました。
+- [AstrBot](https://github.com/AstrBotDevs/AstrBot) でチームと WeChat をつなぎ、スマートフォンから仕事を依頼し、質問に答え、結果を受け取っています。
+
+*これら五つのプロジェクトや開発チームから、スポンサーとしての支援は受けていません。*
+
 ## 図録と資料
 
 図録には設計図 83 点と事例 54 件を収録。初期案と改訂案を中国語の表記で残しました。役割と業務内容は演習用に再構成しています。
 
 [図録を開く](book/ja/map.md) · [出典](book/ja/sources.md) · [更新履歴](CHANGELOG.md)
-
-## 謝辞
-
-最初の設計図を練るところから、実装、届かなかった返信の調査、障害の再現まで、構想を動くシステムにする過程で力を貸してくれた [OpenAI Codex](https://openai.com/codex/)、[Google Antigravity](https://antigravity.google/)、[DeepSeek](https://www.deepseek.com/) に感謝します。
 
 ---
 
