@@ -117,8 +117,6 @@ WeChat の送受信には [AstrBot](https://github.com/AstrBotDevs/AstrBot) を�
 - [Orca](https://github.com/stablyai/orca) で 27 の役割ごとに専用の会話を用意し、仕事の割り当て、引き継ぎ、報告ができるようにしました。
 - [AstrBot](https://github.com/AstrBotDevs/AstrBot) でチームと WeChat をつなぎ、スマートフォンから仕事を依頼し、質問に答え、結果を受け取っています。
 
-*これら五つのプロジェクトや開発チームから、スポンサーとしての支援は受けていません。*
-
 ## 図録と資料
 
 図録には設計図 83 点と事例 54 件を収録。初期案と改訂案を中国語の表記で残しました。役割と業務内容は演習用に再構成しています。

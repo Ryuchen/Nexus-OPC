@@ -117,8 +117,6 @@ I built the entire Nexus-OPC system on these five projects. I’m grateful to ev
 - In [Orca](https://github.com/stablyai/orca), I gave each of the 27 roles its own conversation so agents can delegate tasks, hand off work and report back.
 - I use [AstrBot](https://github.com/AstrBotDevs/AstrBot) to connect the team to WeChat so I can assign work, answer questions and receive results on my phone.
 
-*I received no sponsorship from these five projects or their teams.*
-
 ## Atlas and references
 
 The atlas collects 83 design sketches and 54 cases with the original Chinese labels. It includes early proposals and later revisions. Roles and scenarios have been adapted for the book.
