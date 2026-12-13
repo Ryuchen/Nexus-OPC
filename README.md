@@ -10,6 +10,8 @@
 
 <p align="center"><a href="book/en/01.md"><img src="art/studio.png" alt="A founder and AI teammates follow an orange ticket through a pixel-art studio at night" width="960" /></a></p>
 
+> **In active development**　I’ll open-source the Nexus-OPC software in a future release. For now, this repository is home to the illustrated book.
+
 ## Preface · Why ReAct?
 
 Once, I got a ticket number on my phone and then silence. I found the answer sitting in a teammate’s own chat. If I’d tested only whether someone took the job, I would have called that a success. I was still waiting for the answer.
@@ -82,11 +84,39 @@ Every step pairs a diagram with a task and a way to check your work. For N17, al
 | **Keep work moving** | [07 · Resume after an interruption](book/en/07.md)<br />[08 · What deserves a memory](book/en/08.md)<br />[09 · Route the first engineering order](book/en/09.md)<br />[10 · Choose the model before work starts](book/en/10.md) |
 | **Improve the way the team works** | [11 · Seven pilots, seven exit tests](book/en/11.md)<br />[12 · Learn from a repeated mistake](book/en/12.md)<br />[13 · A meeting room that can fail safely](book/en/13.md) |
 
+## How Nexus-OPC works
+
+I set up 27 roles in [Orca](https://github.com/stablyai/orca), each with its own primary conversation. Agents use [ReAct](https://arxiv.org/abs/2210.03629) to decide what to do next. A Python dispatcher coordinates handoffs through the Orca CLI and ties replies and reviews to the original request.
+
+PostgreSQL stores tickets, events and approved knowledge. Redis carries only the event IDs that wake workers. Agents use MCP to retrieve knowledge within their role’s permissions.
+
+[AstrBot](https://github.com/AstrBotDevs/AstrBot) handles WeChat messages. The virtual office uses [Three.js](https://threejs.org/) and WebGL to show task and conversation updates from a local gateway.
+
+### What works and what’s missing
+
+As of 13 December 2026, small groups have tested synthetic tickets in live conversations. People still oversee day-to-day operations.
+
+| Verified so far | Still to do |
+| --- | --- |
+| All 27 roles have separate conversations. Seven agent runtimes passed startup checks. | Test model responses, account access and tool permissions for each setup. |
+| Test runs covered replies up the reporting chain, one round of rework and recovery after a restart. | Route everyday requests through one queue, enforce capacity limits and deliver a real engineering change. |
+| WeChat messaging, owner decisions and the office dashboard each have a working entry point. | Reconcile the final WeChat reply, the original question card and the dashboard for the same ticket. |
+| Four agents completed an engineering review in private chats. | Register the chair and reserve capacity before meetings. The group API still limits automatic thread creation. |
+| Role-based search, human review and withdrawal of knowledge entries work. | Submit lessons from real deliveries for review and measure whether adopted changes reduce rework. |
+
+The next test is a small, reversible change. I’ll follow it from scoping and assignment through independent review and a reply to the requester. Operations and disaster recovery are on hold.
+
+**Open-source plans**　I’m continuing to develop the software privately. I still need to verify that it installs and runs in a clean environment. I’ll announce the release scope, timing and software license separately. The existing [Rights notice](LICENSE) still applies to the book and illustrations.
+
 ## Atlas and references
 
 The atlas collects 83 design sketches and 54 cases with the original Chinese labels. It includes early proposals and later revisions. Roles and scenarios have been adapted for the book.
 
 [Browse the atlas](book/en/map.md) · [References](book/en/sources.md) · [Changelog](CHANGELOG.md)
+
+## Acknowledgments
+
+My thanks to [OpenAI Codex](https://openai.com/codex/), [Google Antigravity](https://antigravity.google/) and [DeepSeek](https://www.deepseek.com/) for helping me turn early sketches into a working system, write code, trace missing replies and replay failures.
 
 ---
 
