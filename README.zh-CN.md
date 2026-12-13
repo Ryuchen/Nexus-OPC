@@ -90,6 +90,18 @@
 
 ---
 
-<p align="center">作者 <a href="https://github.com/Ryuchen">Ryuchen</a> &nbsp;·&nbsp; <a href="https://github.com/Ryuchen/ImageBed/blob/sponsor/SPONSOR.md">支持作者 ↗</a></p>
+<h2 align="center">支持作者</h2>
+
+<p align="center">如果这本书对你有帮助，欢迎请 <a href="https://github.com/Ryuchen">Ryuchen</a> 喝杯咖啡。</p>
+
+<table align="center">
+<tr><th align="center">微信支付</th><th align="center">支付宝</th></tr>
+<tr>
+<td align="center"><a href="https://raw.githubusercontent.com/Ryuchen/ImageBed/sponsor/wechat.jpg"><img src="https://raw.githubusercontent.com/Ryuchen/ImageBed/sponsor/wechat.jpg" width="236" alt="Ryuchen · 微信支付 赞助码" /></a></td>
+<td align="center"><a href="https://raw.githubusercontent.com/Ryuchen/ImageBed/sponsor/alipay.jpg"><img src="https://raw.githubusercontent.com/Ryuchen/ImageBed/sponsor/alipay.jpg" width="236" alt="Ryuchen · 支付宝 赞助码" /></a></td>
+</tr>
+</table>
+
+<p align="center"><sub>点击二维码可查看原图。赞助自愿，付款前请核对收款人。 &nbsp;·&nbsp; <a href="https://github.com/Ryuchen/ImageBed/blob/sponsor/SPONSOR.md">赞助主页 ↗</a></sub></p>
 
 <p align="center"><sub>© 2026 Ryuchen · <a href="LICENSE">权利声明</a><br />仅供阅读。除适用法律及 GitHub 平台条款允许的范围外，未经权利人书面许可，不得转载、改编、翻译或再发行。</sub></p>

@@ -90,6 +90,18 @@ The atlas collects 83 design sketches and 54 cases with the original Chinese lab
 
 ---
 
-<p align="center">By <a href="https://github.com/Ryuchen">Ryuchen</a> &nbsp;·&nbsp; <a href="https://github.com/Ryuchen/ImageBed/blob/sponsor/SPONSOR.md">Support the author ↗</a></p>
+<h2 align="center">Sponsor Ryuchen</h2>
+
+<p align="center">If this guide helped you build your team, you can buy <a href="https://github.com/Ryuchen">Ryuchen</a> a coffee.</p>
+
+<table align="center">
+<tr><th align="center">WeChat Pay</th><th align="center">Alipay</th></tr>
+<tr>
+<td align="center"><a href="https://raw.githubusercontent.com/Ryuchen/ImageBed/sponsor/wechat.jpg"><img src="https://raw.githubusercontent.com/Ryuchen/ImageBed/sponsor/wechat.jpg" width="236" alt="Ryuchen · WeChat Pay QR code" /></a></td>
+<td align="center"><a href="https://raw.githubusercontent.com/Ryuchen/ImageBed/sponsor/alipay.jpg"><img src="https://raw.githubusercontent.com/Ryuchen/ImageBed/sponsor/alipay.jpg" width="236" alt="Ryuchen · Alipay QR code" /></a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Select a code to view it full size. Support is optional. Please check the recipient before paying. &nbsp;·&nbsp; <a href="https://github.com/Ryuchen/ImageBed/blob/sponsor/SPONSOR.md">Sponsor page ↗</a></sub></p>
 
 <p align="center"><sub>© 2026 Ryuchen · <a href="LICENSE">Rights notice</a><br />Reading edition. Apart from rights under applicable law and GitHub’s terms, republication, adaptation, translation and redistribution require written permission.</sub></p>

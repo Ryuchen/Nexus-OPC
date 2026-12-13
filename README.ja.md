@@ -90,6 +90,18 @@
 
 ---
 
-<p align="center">著者 <a href="https://github.com/Ryuchen">Ryuchen</a> &nbsp;·&nbsp; <a href="https://github.com/Ryuchen/ImageBed/blob/sponsor/SPONSOR.md">著者を支援 ↗</a></p>
+<h2 align="center">著者を応援する</h2>
+
+<p align="center">この本が役に立ったら、<a href="https://github.com/Ryuchen">Ryuchen</a> にコーヒーを一杯おごっていただけるとうれしいです。</p>
+
+<table align="center">
+<tr><th align="center">WeChat Pay（微信支付）</th><th align="center">Alipay（支付宝）</th></tr>
+<tr>
+<td align="center"><a href="https://raw.githubusercontent.com/Ryuchen/ImageBed/sponsor/wechat.jpg"><img src="https://raw.githubusercontent.com/Ryuchen/ImageBed/sponsor/wechat.jpg" width="236" alt="Ryuchen · WeChat Pay（微信支付） 支援用 QR コード" /></a></td>
+<td align="center"><a href="https://raw.githubusercontent.com/Ryuchen/ImageBed/sponsor/alipay.jpg"><img src="https://raw.githubusercontent.com/Ryuchen/ImageBed/sponsor/alipay.jpg" width="236" alt="Ryuchen · Alipay（支付宝） 支援用 QR コード" /></a></td>
+</tr>
+</table>
+
+<p align="center"><sub>コードをタップすると原寸で表示されます。支援は任意です。お支払い前に送金先をご確認ください。 &nbsp;·&nbsp; <a href="https://github.com/Ryuchen/ImageBed/blob/sponsor/SPONSOR.md">支援ページ ↗</a></sub></p>
 
 <p align="center"><sub>© 2026 Ryuchen · <a href="LICENSE">権利表記</a><br />閲覧用。法令および GitHub の規約で認められる範囲を除き、転載、翻案、翻訳、再配布には書面の許可が必要。</sub></p>

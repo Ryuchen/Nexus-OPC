@@ -90,6 +90,18 @@
 
 ---
 
-<p align="center">지은이 <a href="https://github.com/Ryuchen">Ryuchen</a> &nbsp;·&nbsp; <a href="https://github.com/Ryuchen/ImageBed/blob/sponsor/SPONSOR.md">저자 후원 ↗</a></p>
+<h2 align="center">저자 후원하기</h2>
+
+<p align="center">이 책이 도움이 되었다면 <a href="https://github.com/Ryuchen">Ryuchen</a>에게 커피 한 잔을 선물해 주세요.</p>
+
+<table align="center">
+<tr><th align="center">위챗페이</th><th align="center">알리페이</th></tr>
+<tr>
+<td align="center"><a href="https://raw.githubusercontent.com/Ryuchen/ImageBed/sponsor/wechat.jpg"><img src="https://raw.githubusercontent.com/Ryuchen/ImageBed/sponsor/wechat.jpg" width="236" alt="Ryuchen · 위챗페이 후원 QR 코드" /></a></td>
+<td align="center"><a href="https://raw.githubusercontent.com/Ryuchen/ImageBed/sponsor/alipay.jpg"><img src="https://raw.githubusercontent.com/Ryuchen/ImageBed/sponsor/alipay.jpg" width="236" alt="Ryuchen · 알리페이 후원 QR 코드" /></a></td>
+</tr>
+</table>
+
+<p align="center"><sub>QR 코드를 누르면 원본이 열립니다. 후원은 자율입니다. 결제 전 받는 사람을 확인해 주세요. &nbsp;·&nbsp; <a href="https://github.com/Ryuchen/ImageBed/blob/sponsor/SPONSOR.md">후원 페이지 ↗</a></sub></p>
 
 <p align="center"><sub>© 2026 Ryuchen · <a href="LICENSE">권리 안내</a><br />열람용이다. 법령 및 GitHub 약관이 허용하는 범위를 제외하고 전재, 각색, 번역 및 재배포에는 서면 허락이 필요하다.</sub></p>
