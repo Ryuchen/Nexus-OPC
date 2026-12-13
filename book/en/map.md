@@ -1,0 +1,187 @@
+[简体中文](../zh/map.md) · **English** · [日本語](../ja/map.md) · [한국어](../ko/map.md) · [Contents](../../README.md)
+
+# Plate index
+
+Archive plates preserve the original Chinese labels. Earlier roles and proposals may differ from the chapter’s acceptance criteria.
+
+## [01 · Get one assistant working](01.md)
+
+- [H01 · The whole company](../../plates/H01.md)
+- [H12 · Runtime foundations](../../plates/H12.md)
+- [H15 · Evolving architecture](../../plates/H15.md)
+- [H62 · Entry and evidence](../../plates/H62.md)
+
+## [02 · Build the reporting tree](02.md)
+
+- [S18 · Deduplicate a briefing](../../plates/S18.md)
+- [H65 · Reporting chain](../../plates/H65.md)
+- [H66 · Broken links](../../plates/H66.md)
+- [H69 · First team map](../../plates/H69.md)
+
+## [03 · Give each role a contract](03.md)
+
+- [H67 · Load order](../../plates/H67.md)
+- [H68 · Role files](../../plates/H68.md)
+- [H70 · Directory index](../../plates/H70.md)
+- [H71 · Identity and folders](../../plates/H71.md)
+
+## [04 · One message, one route](04.md)
+
+- [S01 · Quote the original question](../../plates/S01.md)
+- [S02 · Reject an expired quote](../../plates/S02.md)
+- [S03 · A private handoff back to the owner](../../plates/S03.md)
+- [S04 · Direct reply on request](../../plates/S04.md)
+- [S05 · Choices A, B and C](../../plates/S05.md)
+- [S06 · Mail, dates and drafting](../../plates/S06.md)
+- [S07 · Adjust a weekly plan](../../plates/S07.md)
+- [D05 · Delegate or reply directly?](../../plates/D05.md)
+- [F06 · Messaging handoff](../../plates/F06.md)
+
+## [05 · Let evidence change the next move](05.md)
+
+- [S19 · ReAct · Verify, repair, wait and resume](../../plates/S19.md)
+- [D01 · Two pages of one scene](../../plates/D01.md)
+- [H37 · Action and observation](../../plates/H37.md)
+- [H38 · Evidence gaps](../../plates/H38.md)
+- [H46 · Execution sketch](../../plates/H46.md)
+- [H72 · Review boundary](../../plates/H72.md)
+- [H78 · Minimal context](../../plates/H78.md)
+- [H79 · Original ReAct loop](../../plates/H79.md)
+
+## [06 · From two people to a team](06.md)
+
+- [S17 · Two companies, two ledgers](../../plates/S17.md)
+- [F01 · Editorial correction](../../plates/F01.md)
+- [F02 · Missing finance evidence](../../plates/F02.md)
+- [H31 · Module layout](../../plates/H31.md)
+- [H32 · Composition sketch](../../plates/H32.md)
+- [H33 · First layout](../../plates/H33.md)
+- [H34 · Early services](../../plates/H34.md)
+- [H35 · Intake](../../plates/H35.md)
+- [H39 · Meeting failures](../../plates/H39.md)
+- [H40 · First meeting](../../plates/H40.md)
+- [H41 · Booking sketch](../../plates/H41.md)
+- [H42 · Directed replies](../../plates/H42.md)
+- [H44 · Register work](../../plates/H44.md)
+- [H47 · Four layers](../../plates/H47.md)
+- [H48 · Two ledgers](../../plates/H48.md)
+- [H49 · Capacity](../../plates/H49.md)
+- [H50 · A single revision](../../plates/H50.md)
+- [H51 · Task IDs](../../plates/H51.md)
+- [H52 · Return via a tool](../../plates/H52.md)
+- [H53 · Evidence contract](../../plates/H53.md)
+- [H54 · Independent check](../../plates/H54.md)
+- [H55 · Event wakeup](../../plates/H55.md)
+- [H56 · Approve and revoke](../../plates/H56.md)
+- [H57 · Access boundary](../../plates/H57.md)
+- [H58 · Local services](../../plates/H58.md)
+- [H75 · Messages and memory](../../plates/H75.md)
+- [H76 · Handoff timing](../../plates/H76.md)
+- [H82 · Early automation proposal](../../plates/H82.md)
+- [H83 · Calling a meeting](../../plates/H83.md)
+
+## [07 · Resume after an interruption](07.md)
+
+- [T04 · A missing write receipt](../../plates/T04.md)
+- [T17 · Two channels, one order](../../plates/T17.md)
+- [T18 · An exception reaches the owner](../../plates/T18.md)
+- [T19 · Recover the host](../../plates/T19.md)
+- [T20 · Pause dispatch](../../plates/T20.md)
+- [H23 · Office signals](../../plates/H23.md)
+- [H24 · Restart reconciliation](../../plates/H24.md)
+- [H25 · Recovery probe](../../plates/H25.md)
+- [H26 · Four participants](../../plates/H26.md)
+- [H27 · Single hop](../../plates/H27.md)
+- [H28 · Message dispatch](../../plates/H28.md)
+- [H29 · Circuit breaker](../../plates/H29.md)
+- [H30 · One lost branch](../../plates/H30.md)
+
+## [08 · What deserves a memory](08.md)
+
+- [S20 · Messaging and memory prototype](../../plates/S20.md)
+- [F07 · Review a memory](../../plates/F07.md)
+- [H18 · Review routing](../../plates/H18.md)
+- [H19 · Three readers](../../plates/H19.md)
+- [H20 · Memory access](../../plates/H20.md)
+- [H21 · Revoking a note](../../plates/H21.md)
+- [H36 · Retain and retrieve](../../plates/H36.md)
+- [H45 · Deduplicate a lesson](../../plates/H45.md)
+- [H59 · Memory gateway](../../plates/H59.md)
+- [H60 · Notebook sketch](../../plates/H60.md)
+- [H61 · Candidate lesson](../../plates/H61.md)
+- [H77 · Memory scopes](../../plates/H77.md)
+
+## [09 · Route the first engineering order](09.md)
+
+- [S08 · From shop defect to review](../../plates/S08.md)
+- [S09 · Return a failed check once](../../plates/S09.md)
+- [T01 · Two-shop repair](../../plates/T01.md)
+- [T03 · Reopen a single child order](../../plates/T03.md)
+- [T06 · Static site build failure](../../plates/T06.md)
+- [T10 · A gap in delivery](../../plates/T10.md)
+- [D02 · Are passing tests enough?](../../plates/D02.md)
+- [D03 · Engineering and store acceptance](../../plates/D03.md)
+- [F03 · An engineering order](../../plates/F03.md)
+- [H02 · Engineering handoff](../../plates/H02.md)
+- [H13 · Request and acceptance](../../plates/H13.md)
+- [H16 · Return path](../../plates/H16.md)
+- [H17 · Engineering preflight](../../plates/H17.md)
+- [H63 · Layered acceptance](../../plates/H63.md)
+- [H64 · One repair](../../plates/H64.md)
+- [H80 · Assignment and QA](../../plates/H80.md)
+
+## [10 · Choose the model before work starts](10.md)
+
+- [S10 · Worker trial limits](../../plates/S10.md)
+- [S11 · A constrained external worker](../../plates/S11.md)
+- [T14 · Compare two runtimes](../../plates/T14.md)
+- [H73 · External worker](../../plates/H73.md)
+- [H74 · Worker boundary](../../plates/H74.md)
+
+## [11 · Seven pilots, seven exit tests](11.md)
+
+- [S12 · Conflicting shop policies](../../plates/S12.md)
+- [S13 · Adapt and distribute a work](../../plates/S13.md)
+- [S14 · Stream and promote a show](../../plates/S14.md)
+- [S15 · From presales to acceptance](../../plates/S15.md)
+- [S16 · Recheck a client defect](../../plates/S16.md)
+- [T02 · North shop prices](../../plates/T02.md)
+- [T05 · Three drafts from one note](../../plates/T05.md)
+- [T07 · From storyboard to channel](../../plates/T07.md)
+- [T08 · Recover a live broadcast](../../plates/T08.md)
+- [T09 · One release, two environments](../../plates/T09.md)
+- [T11 · Personal project receipts](../../plates/T11.md)
+- [T12 · Studio accounts](../../plates/T12.md)
+- [T13 · Client accounts](../../plates/T13.md)
+- [D04 · An uncertain price](../../plates/D04.md)
+- [D06 · Avoid publishing twice](../../plates/D06.md)
+- [F04 · Conflicting answers](../../plates/F04.md)
+- [F05 · Client acceptance](../../plates/F05.md)
+- [F08 · Show promotion](../../plates/F08.md)
+- [H22 · Earlier roadmap](../../plates/H22.md)
+
+## [12 · Learn from a repeated mistake](12.md)
+
+- [T15 · Accept an improvement](../../plates/T15.md)
+- [T16 · Withdraw a change](../../plates/T16.md)
+- [H14 · From revision to advice](../../plates/H14.md)
+
+## [13 · A meeting room that can fail safely](13.md)
+
+- [H03 · Identity registry](../../plates/H03.md)
+- [H04 · Six native messages](../../plates/H04.md)
+- [H05 · Meeting layers](../../plates/H05.md)
+- [H06 · Directed questions](../../plates/H06.md)
+- [H07 · Fault containment](../../plates/H07.md)
+- [H08 · Meeting states](../../plates/H08.md)
+- [H09 · Room sketch](../../plates/H09.md)
+- [H10 · Before the meeting](../../plates/H10.md)
+- [H11 · Agenda and minutes](../../plates/H11.md)
+- [H43 · When to meet](../../plates/H43.md)
+- [H81 · Meeting transports](../../plates/H81.md)
+
+---
+
+← [Paper lab · One ticket, eight events](case.md) · [Contents](../../README.md) · [References](sources.md) →
+
+© 2026 Ryuchen · Reading edition. Apart from rights under applicable law and GitHub’s terms, republication, adaptation, translation and redistribution require written permission.

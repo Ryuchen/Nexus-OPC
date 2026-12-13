@@ -1,0 +1,187 @@
+[简体中文](../zh/map.md) · [English](../en/map.md) · [日本語](../ja/map.md) · **한국어** · [목차](../../README.ko.md)
+
+# 원도 목차
+
+원도는 중국어 표기를 보존했다. 초기 가정과 명칭은 현재 장의 기준과 다를 수 있다.
+
+## [01 · 한 명부터 연결하기](01.md)
+
+- [H01 · The whole company](../../plates/H01.md)
+- [H12 · Runtime foundations](../../plates/H12.md)
+- [H15 · Evolving architecture](../../plates/H15.md)
+- [H62 · Entry and evidence](../../plates/H62.md)
+
+## [02 · 보고 체계 만들기](02.md)
+
+- [S18 · 보고 중복 제거](../../plates/S18.md)
+- [H65 · Reporting chain](../../plates/H65.md)
+- [H66 · Broken links](../../plates/H66.md)
+- [H69 · First team map](../../plates/H69.md)
+
+## [03 · 역할과 작업 공간](03.md)
+
+- [H67 · Load order](../../plates/H67.md)
+- [H68 · Role files](../../plates/H68.md)
+- [H70 · Directory index](../../plates/H70.md)
+- [H71 · Identity and folders](../../plates/H71.md)
+
+## [04 · 메시지 하나에 경로 하나](04.md)
+
+- [S01 · 원 질문 인용](../../plates/S01.md)
+- [S02 · 만료된 인용](../../plates/S02.md)
+- [S03 · 개인 의뢰 회신](../../plates/S03.md)
+- [S04 · 지정 직답](../../plates/S04.md)
+- [S05 · 선택지와 재개](../../plates/S05.md)
+- [S06 · 메일과 일정](../../plates/S06.md)
+- [S07 · 주간 계획 수정](../../plates/S07.md)
+- [D05 · 위임과 직답](../../plates/D05.md)
+- [F06 · 메시지 인계](../../plates/F06.md)
+
+## [05 · 관찰에 따라 다음 행동 바꾸기](05.md)
+
+- [S19 · ReAct · 검증, 수정, 대기, 재개](../../plates/S19.md)
+- [D01 · 한 장면 두 쪽](../../plates/D01.md)
+- [H37 · Action and observation](../../plates/H37.md)
+- [H38 · Evidence gaps](../../plates/H38.md)
+- [H46 · Execution sketch](../../plates/H46.md)
+- [H72 · Review boundary](../../plates/H72.md)
+- [H78 · Minimal context](../../plates/H78.md)
+- [H79 · Original ReAct loop](../../plates/H79.md)
+
+## [06 · 둘에서 팀으로](06.md)
+
+- [S17 · 회사별 장부](../../plates/S17.md)
+- [F01 · 편집부 부분 수정](../../plates/F01.md)
+- [F02 · 회계 증빙 누락](../../plates/F02.md)
+- [H31 · Module layout](../../plates/H31.md)
+- [H32 · Composition sketch](../../plates/H32.md)
+- [H33 · First layout](../../plates/H33.md)
+- [H34 · Early services](../../plates/H34.md)
+- [H35 · Intake](../../plates/H35.md)
+- [H39 · Meeting failures](../../plates/H39.md)
+- [H40 · First meeting](../../plates/H40.md)
+- [H41 · Booking sketch](../../plates/H41.md)
+- [H42 · Directed replies](../../plates/H42.md)
+- [H44 · Register work](../../plates/H44.md)
+- [H47 · Four layers](../../plates/H47.md)
+- [H48 · Two ledgers](../../plates/H48.md)
+- [H49 · Capacity](../../plates/H49.md)
+- [H50 · A single revision](../../plates/H50.md)
+- [H51 · Task IDs](../../plates/H51.md)
+- [H52 · Return via a tool](../../plates/H52.md)
+- [H53 · Evidence contract](../../plates/H53.md)
+- [H54 · Independent check](../../plates/H54.md)
+- [H55 · Event wakeup](../../plates/H55.md)
+- [H56 · Approve and revoke](../../plates/H56.md)
+- [H57 · Access boundary](../../plates/H57.md)
+- [H58 · Local services](../../plates/H58.md)
+- [H75 · Messages and memory](../../plates/H75.md)
+- [H76 · Handoff timing](../../plates/H76.md)
+- [H82 · Early automation proposal](../../plates/H82.md)
+- [H83 · Calling a meeting](../../plates/H83.md)
+
+## [07 · 끊긴 곳에서 재개하기](07.md)
+
+- [T04 · 기록 수신 누락](../../plates/T04.md)
+- [T17 · 두 경로와 한 건](../../plates/T17.md)
+- [T18 · 대표에게 예외 전달](../../plates/T18.md)
+- [T19 · 호스트 복구](../../plates/T19.md)
+- [T20 · 배정 정지](../../plates/T20.md)
+- [H23 · Office signals](../../plates/H23.md)
+- [H24 · Restart reconciliation](../../plates/H24.md)
+- [H25 · Recovery probe](../../plates/H25.md)
+- [H26 · Four participants](../../plates/H26.md)
+- [H27 · Single hop](../../plates/H27.md)
+- [H28 · Message dispatch](../../plates/H28.md)
+- [H29 · Circuit breaker](../../plates/H29.md)
+- [H30 · One lost branch](../../plates/H30.md)
+
+## [08 · 무엇을 기억할까](08.md)
+
+- [S20 · 통신과 기억 시제품](../../plates/S20.md)
+- [F07 · 기억 심사](../../plates/F07.md)
+- [H18 · Review routing](../../plates/H18.md)
+- [H19 · Three readers](../../plates/H19.md)
+- [H20 · Memory access](../../plates/H20.md)
+- [H21 · Revoking a note](../../plates/H21.md)
+- [H36 · Retain and retrieve](../../plates/H36.md)
+- [H45 · Deduplicate a lesson](../../plates/H45.md)
+- [H59 · Memory gateway](../../plates/H59.md)
+- [H60 · Notebook sketch](../../plates/H60.md)
+- [H61 · Candidate lesson](../../plates/H61.md)
+- [H77 · Memory scopes](../../plates/H77.md)
+
+## [09 · 첫 개발 요청 맡기기](09.md)
+
+- [S08 · 매장 결함부터 검증까지](../../plates/S08.md)
+- [S09 · 한 번 반려](../../plates/S09.md)
+- [T01 · 두 매장 수정](../../plates/T01.md)
+- [T03 · 하위 작업만 재개](../../plates/T03.md)
+- [T06 · 정적 사이트 빌드 장애](../../plates/T06.md)
+- [T10 · 납품 범위 누락](../../plates/T10.md)
+- [D02 · 시험 통과면 충분할까](../../plates/D02.md)
+- [D03 · 기술 검증과 매장 확인](../../plates/D03.md)
+- [F03 · 개발 요청](../../plates/F03.md)
+- [H02 · Engineering handoff](../../plates/H02.md)
+- [H13 · Request and acceptance](../../plates/H13.md)
+- [H16 · Return path](../../plates/H16.md)
+- [H17 · Engineering preflight](../../plates/H17.md)
+- [H63 · Layered acceptance](../../plates/H63.md)
+- [H64 · One repair](../../plates/H64.md)
+- [H80 · Assignment and QA](../../plates/H80.md)
+
+## [10 · 시작 전에 모델 고르기](10.md)
+
+- [S10 · 작업자 시험 범위](../../plates/S10.md)
+- [S11 · 제한된 외부 실행기](../../plates/S11.md)
+- [T14 · 두 실행 경로 비교](../../plates/T14.md)
+- [H73 · External worker](../../plates/H73.md)
+- [H74 · Worker boundary](../../plates/H74.md)
+
+## [11 · 일곱 업무의 통과 조건](11.md)
+
+- [S12 · 매장 규정 충돌](../../plates/S12.md)
+- [S13 · 각색과 배포](../../plates/S13.md)
+- [S14 · 방송과 홍보](../../plates/S14.md)
+- [S15 · 제안부터 납품까지](../../plates/S15.md)
+- [S16 · 고객 환경 재검증](../../plates/S16.md)
+- [T02 · 북점 가격](../../plates/T02.md)
+- [T05 · 문서 하나로 세 초안](../../plates/T05.md)
+- [T07 · 콘티부터 채널까지](../../plates/T07.md)
+- [T08 · 생방송 복구](../../plates/T08.md)
+- [T09 · 같은 판과 두 환경](../../plates/T09.md)
+- [T11 · 개인 사업 증빙](../../plates/T11.md)
+- [T12 · 제작팀 장부](../../plates/T12.md)
+- [T13 · 제품팀 장부](../../plates/T13.md)
+- [D04 · 불명확한 가격](../../plates/D04.md)
+- [D06 · 중복 게시 방지](../../plates/D06.md)
+- [F04 · 답변 충돌](../../plates/F04.md)
+- [F05 · 고객 검수](../../plates/F05.md)
+- [F08 · 방송 홍보](../../plates/F08.md)
+- [H22 · Earlier roadmap](../../plates/H22.md)
+
+## [12 · 반복 실수에서 배우기](12.md)
+
+- [T15 · 개선안 채택](../../plates/T15.md)
+- [T16 · 개선 철회](../../plates/T16.md)
+- [H14 · From revision to advice](../../plates/H14.md)
+
+## [13 · 모두를 멈추지 않는 회의실](13.md)
+
+- [H03 · Identity registry](../../plates/H03.md)
+- [H04 · Six native messages](../../plates/H04.md)
+- [H05 · Meeting layers](../../plates/H05.md)
+- [H06 · Directed questions](../../plates/H06.md)
+- [H07 · Fault containment](../../plates/H07.md)
+- [H08 · Meeting states](../../plates/H08.md)
+- [H09 · Room sketch](../../plates/H09.md)
+- [H10 · Before the meeting](../../plates/H10.md)
+- [H11 · Agenda and minutes](../../plates/H11.md)
+- [H43 · When to meet](../../plates/H43.md)
+- [H81 · Meeting transports](../../plates/H81.md)
+
+---
+
+← [종이 실습 · 한 건과 여덟 사건](case.md) · [목차](../../README.ko.md) · [참고 자료](sources.md) →
+
+© 2026 Ryuchen · 열람용이다. 법령 및 GitHub 약관이 허용하는 범위를 제외하고 전재, 각색, 번역 및 재배포에는 서면 허락이 필요하다.

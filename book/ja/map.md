@@ -1,0 +1,187 @@
+[简体中文](../zh/map.md) · [English](../en/map.md) · **日本語** · [한국어](../ko/map.md) · [目次](../../README.ja.md)
+
+# 原図索引
+
+原図は中国語表記のまま掲載する。旧称や当初の仮説より、本章の確認条件を優先する。
+
+## [01 · 一人を動かす](01.md)
+
+- [H01 · The whole company](../../plates/H01.md)
+- [H12 · Runtime foundations](../../plates/H12.md)
+- [H15 · Evolving architecture](../../plates/H15.md)
+- [H62 · Entry and evidence](../../plates/H62.md)
+
+## [02 · 報告の木を作る](02.md)
+
+- [S18 · 報告の重複除去](../../plates/S18.md)
+- [H65 · Reporting chain](../../plates/H65.md)
+- [H66 · Broken links](../../plates/H66.md)
+- [H69 · First team map](../../plates/H69.md)
+
+## [03 · 役割を作業場に置く](03.md)
+
+- [H67 · Load order](../../plates/H67.md)
+- [H68 · Role files](../../plates/H68.md)
+- [H70 · Directory index](../../plates/H70.md)
+- [H71 · Identity and folders](../../plates/H71.md)
+
+## [04 · 一通に一経路](04.md)
+
+- [S01 · 元の質問を引用](../../plates/S01.md)
+- [S02 · 期限切れの引用](../../plates/S02.md)
+- [S03 · 個別依頼の回収](../../plates/S03.md)
+- [S04 · 明示した直答](../../plates/S04.md)
+- [S05 · 選択肢と再開](../../plates/S05.md)
+- [S06 · メール、日程、草案](../../plates/S06.md)
+- [S07 · 週間計画の修正](../../plates/S07.md)
+- [D05 · 任せるか直答か](../../plates/D05.md)
+- [F06 · メッセージの引き継ぎ](../../plates/F06.md)
+
+## [05 · 観察で次の行動を変える](05.md)
+
+- [S19 · ReAct・検証、修正、待機、再開](../../plates/S19.md)
+- [D01 · 同じ場面の二ページ](../../plates/D01.md)
+- [H37 · Action and observation](../../plates/H37.md)
+- [H38 · Evidence gaps](../../plates/H38.md)
+- [H46 · Execution sketch](../../plates/H46.md)
+- [H72 · Review boundary](../../plates/H72.md)
+- [H78 · Minimal context](../../plates/H78.md)
+- [H79 · Original ReAct loop](../../plates/H79.md)
+
+## [06 · 二人から全員へ](06.md)
+
+- [S17 · 会社別の帳簿](../../plates/S17.md)
+- [F01 · 編集の部分修正](../../plates/F01.md)
+- [F02 · 会計の証憑不足](../../plates/F02.md)
+- [H31 · Module layout](../../plates/H31.md)
+- [H32 · Composition sketch](../../plates/H32.md)
+- [H33 · First layout](../../plates/H33.md)
+- [H34 · Early services](../../plates/H34.md)
+- [H35 · Intake](../../plates/H35.md)
+- [H39 · Meeting failures](../../plates/H39.md)
+- [H40 · First meeting](../../plates/H40.md)
+- [H41 · Booking sketch](../../plates/H41.md)
+- [H42 · Directed replies](../../plates/H42.md)
+- [H44 · Register work](../../plates/H44.md)
+- [H47 · Four layers](../../plates/H47.md)
+- [H48 · Two ledgers](../../plates/H48.md)
+- [H49 · Capacity](../../plates/H49.md)
+- [H50 · A single revision](../../plates/H50.md)
+- [H51 · Task IDs](../../plates/H51.md)
+- [H52 · Return via a tool](../../plates/H52.md)
+- [H53 · Evidence contract](../../plates/H53.md)
+- [H54 · Independent check](../../plates/H54.md)
+- [H55 · Event wakeup](../../plates/H55.md)
+- [H56 · Approve and revoke](../../plates/H56.md)
+- [H57 · Access boundary](../../plates/H57.md)
+- [H58 · Local services](../../plates/H58.md)
+- [H75 · Messages and memory](../../plates/H75.md)
+- [H76 · Handoff timing](../../plates/H76.md)
+- [H82 · Early automation proposal](../../plates/H82.md)
+- [H83 · Calling a meeting](../../plates/H83.md)
+
+## [07 · 切断後の再開](07.md)
+
+- [T04 · 書込み記録が不明](../../plates/T04.md)
+- [T17 · 二つの入口と一件](../../plates/T17.md)
+- [T18 · 本人への例外報告](../../plates/T18.md)
+- [T19 · 接続復帰](../../plates/T19.md)
+- [T20 · 派工の停止](../../plates/T20.md)
+- [H23 · Office signals](../../plates/H23.md)
+- [H24 · Restart reconciliation](../../plates/H24.md)
+- [H25 · Recovery probe](../../plates/H25.md)
+- [H26 · Four participants](../../plates/H26.md)
+- [H27 · Single hop](../../plates/H27.md)
+- [H28 · Message dispatch](../../plates/H28.md)
+- [H29 · Circuit breaker](../../plates/H29.md)
+- [H30 · One lost branch](../../plates/H30.md)
+
+## [08 · 何を記憶するか](08.md)
+
+- [S20 · 通信と記憶の試作](../../plates/S20.md)
+- [F07 · 記憶の審査](../../plates/F07.md)
+- [H18 · Review routing](../../plates/H18.md)
+- [H19 · Three readers](../../plates/H19.md)
+- [H20 · Memory access](../../plates/H20.md)
+- [H21 · Revoking a note](../../plates/H21.md)
+- [H36 · Retain and retrieve](../../plates/H36.md)
+- [H45 · Deduplicate a lesson](../../plates/H45.md)
+- [H59 · Memory gateway](../../plates/H59.md)
+- [H60 · Notebook sketch](../../plates/H60.md)
+- [H61 · Candidate lesson](../../plates/H61.md)
+- [H77 · Memory scopes](../../plates/H77.md)
+
+## [09 · 初めての開発依頼](09.md)
+
+- [S08 · 店舗不具合と検証](../../plates/S08.md)
+- [S09 · 一度だけ差し戻す](../../plates/S09.md)
+- [T01 · 二店舗の修正](../../plates/T01.md)
+- [T03 · 子依頼だけを再開](../../plates/T03.md)
+- [T06 · 静的サイトの障害](../../plates/T06.md)
+- [T10 · 納品範囲の不足](../../plates/T10.md)
+- [D02 · 試験成功で十分か](../../plates/D02.md)
+- [D03 · 技術検証と店舗確認](../../plates/D03.md)
+- [F03 · 開発依頼](../../plates/F03.md)
+- [H02 · Engineering handoff](../../plates/H02.md)
+- [H13 · Request and acceptance](../../plates/H13.md)
+- [H16 · Return path](../../plates/H16.md)
+- [H17 · Engineering preflight](../../plates/H17.md)
+- [H63 · Layered acceptance](../../plates/H63.md)
+- [H64 · One repair](../../plates/H64.md)
+- [H80 · Assignment and QA](../../plates/H80.md)
+
+## [10 · 着手前にモデルを選ぶ](10.md)
+
+- [S10 · 実行役の試験範囲](../../plates/S10.md)
+- [S11 · 権限を限定した実行役](../../plates/S11.md)
+- [T14 · 二つの経路を比較](../../plates/T14.md)
+- [H73 · External worker](../../plates/H73.md)
+- [H74 · Worker boundary](../../plates/H74.md)
+
+## [11 · 七つの業務試験](11.md)
+
+- [S12 · 店舗規定の衝突](../../plates/S12.md)
+- [S13 · 翻案と配信](../../plates/S13.md)
+- [S14 · 番組の配信と宣伝](../../plates/S14.md)
+- [S15 · 提案から納品まで](../../plates/S15.md)
+- [S16 · 顧客環境の再検証](../../plates/S16.md)
+- [T02 · 北店の料金](../../plates/T02.md)
+- [T05 · 一枚から三稿へ](../../plates/T05.md)
+- [T07 · 絵コンテから配信へ](../../plates/T07.md)
+- [T08 · 配信の中断と引継ぎ](../../plates/T08.md)
+- [T09 · 同じ版を二環境で](../../plates/T09.md)
+- [T11 · 個人事業の記録](../../plates/T11.md)
+- [T12 · 制作部の帳簿](../../plates/T12.md)
+- [T13 · 製品部の帳簿](../../plates/T13.md)
+- [D04 · 価格が不明なとき](../../plates/D04.md)
+- [D06 · 二重配信を防ぐ](../../plates/D06.md)
+- [F04 · 回答の矛盾](../../plates/F04.md)
+- [F05 · 顧客の受入れ](../../plates/F05.md)
+- [F08 · 番組の広報](../../plates/F08.md)
+- [H22 · Earlier roadmap](../../plates/H22.md)
+
+## [12 · 繰り返す間違いから学ぶ](12.md)
+
+- [T15 · 改善案の採用](../../plates/T15.md)
+- [T16 · 改善案の撤回](../../plates/T16.md)
+- [H14 · From revision to advice](../../plates/H14.md)
+
+## [13 · 全員を止めない会議室](13.md)
+
+- [H03 · Identity registry](../../plates/H03.md)
+- [H04 · Six native messages](../../plates/H04.md)
+- [H05 · Meeting layers](../../plates/H05.md)
+- [H06 · Directed questions](../../plates/H06.md)
+- [H07 · Fault containment](../../plates/H07.md)
+- [H08 · Meeting states](../../plates/H08.md)
+- [H09 · Room sketch](../../plates/H09.md)
+- [H10 · Before the meeting](../../plates/H10.md)
+- [H11 · Agenda and minutes](../../plates/H11.md)
+- [H43 · When to meet](../../plates/H43.md)
+- [H81 · Meeting transports](../../plates/H81.md)
+
+---
+
+← [紙上演習 · 一件と八つの出来事](case.md) · [目次](../../README.ja.md) · [出典](sources.md) →
+
+© 2026 Ryuchen · 閲覧用。法令および GitHub の規約で認められる範囲を除き、転載、翻案、翻訳、再配布には書面の許可が必要。
