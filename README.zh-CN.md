@@ -1,14 +1,14 @@
 <h1 align="center"><img src="art/B01.png" alt="" width="48" valign="middle" /> Nexus-OPC</h1>
 
-<p align="center"><samp>13 章 · 97 个实操步骤 · 54 个协作案例</samp><br /><sub><a href="README.md">English</a> · <strong>简体中文</strong> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></sub></p>
+<p align="center"><samp>第二版 · 22 章 · 97 个实操步骤 · 4 篇附录</samp><br /><sub><a href="README.md">English</a> · <strong>简体中文</strong> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></sub></p>
 
 <h2 align="center">一人公司，27 位 AI 同事</h2>
 
 <p align="center">跟着 Ryuchen 从一个助手搭起一支团队。看一张工单怎样交到合适的人手上，谁来验收，哪些决定留给你。</p>
 
-<h3 align="center"><a href="book/zh/01.md"><ins>从第 1 章开始 →</ins></a> &nbsp;·&nbsp; <a href="book/zh/case.md"><ins>试做 N17 纸上练习 →</ins></a></h3>
+<h3 align="center"><a href="reading/zh/README.md"><ins>阅读第二版 →</ins></a> &nbsp;·&nbsp; <a href="reading/zh/Nexus-OPC.pdf">PDF</a> &nbsp;·&nbsp; <a href="book/zh/case.md"><ins>试做 N17 纸上练习 →</ins></a></h3>
 
-<p align="center"><a href="book/zh/01.md"><img src="art/studio.png" alt="夜晚的工作室里，经营者和 AI 同事围着同一张橙色工单工作" width="960" /></a></p>
+<p align="center"><a href="reading/zh/README.md"><img src="art/studio.png" alt="夜晚的工作室里，经营者和 AI 同事围着同一张橙色工单工作" width="960" /></a></p>
 
 > **持续开发中**　我会在后续版本中开源 Nexus-OPC 的系统代码。目前这个仓库提供图文书阅读版。
 
@@ -33,6 +33,12 @@
 推理和行动交替、根据观察调整计划，是 ReAct 的核心。原单追踪、独立复核和一次返工上限，是我给这支团队加的协作规则。我们用模拟任务和小范围内部联调验证了部分流程，日常业务仍由人把关。
 
 [ReAct 原论文](https://arxiv.org/abs/2210.03629) · [判断与分支图](plates/H72.md) · [交接案例](plates/S19.md)
+
+## 阅读第二版
+
+[两家门店，五轮售后测试。从 SWD74 到 SWD78，逐笔核对验收证据和 Token 开销。](reading/zh/22.md)
+
+[00](reading/zh/00.md) · [01](reading/zh/01.md) · [06](reading/zh/06.md) · [14](reading/zh/14.md) · [18](reading/zh/18.md) · [21](reading/zh/21.md) · [22](reading/zh/22.md) · [A](reading/zh/A.md) · [D](reading/zh/D.md) · [目录](reading/zh/README.md)
 
 ## 书中的三个案例
 
@@ -73,7 +79,7 @@
 </tr>
 </table>
 
-## 阅读路线
+## 第一版 · 阅读路线
 
 每一步都配有流程图、动手任务和验收条件。只用纸笔也能完成 N17 练习，无须安装软件或连接账户。
 

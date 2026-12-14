@@ -1,14 +1,14 @@
 <h1 align="center"><img src="art/B01.png" alt="" width="48" valign="middle" /> Nexus-OPC</h1>
 
-<p align="center"><samp>13개 장 · 실습 97단계 · 협업 사례 54개</samp><br /><sub><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <strong>한국어</strong></sub></p>
+<p align="center"><samp>제2판 · 본문 22장 · 실습 97단계 · 부록 4편</samp><br /><sub><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <strong>한국어</strong></sub></p>
 
 <h2 align="center">1인 기업과 AI 동료 27명</h2>
 
 <p align="center">Ryuchen이 그림으로 풀어낸 1인 기업 안내서입니다. 첫 의뢰부터 독립 검토까지 따라가며 무엇을 맡기고 언제 직접 결정할지 살펴보세요.</p>
 
-<h3 align="center"><a href="book/ko/01.md"><ins>1장부터 읽기 →</ins></a> &nbsp;·&nbsp; <a href="book/ko/case.md"><ins>종이로 N17 실습하기 →</ins></a></h3>
+<h3 align="center"><a href="reading/ko/README.md"><ins>제2판 읽기 →</ins></a> &nbsp;·&nbsp; <a href="reading/ko/Nexus-OPC.pdf">PDF</a> &nbsp;·&nbsp; <a href="book/ko/case.md"><ins>종이로 N17 실습하기 →</ins></a></h3>
 
-<p align="center"><a href="book/ko/01.md"><img src="art/studio.png" alt="밤의 작업실에서 주황색 의뢰서 한 장을 따라가는 대표와 AI 동료들" width="960" /></a></p>
+<p align="center"><a href="reading/ko/README.md"><img src="art/studio.png" alt="밤의 작업실에서 주황색 의뢰서 한 장을 따라가는 대표와 AI 동료들" width="960" /></a></p>
 
 > **개발 진행 중**　향후 Nexus-OPC 시스템 코드를 오픈 소스로 공개할 예정입니다. 현재 이 저장소에서는 그림과 함께 책을 읽을 수 있습니다.
 
@@ -33,6 +33,12 @@
 추론과 행동을 번갈아 하며 관찰에 따라 계획을 바꾸는 것이 ReAct의 핵심입니다. 의뢰 추적과 독립 검토, 한 번의 수정 제한은 이 팀에 추가한 규칙입니다. 일부 흐름은 모의 과제와 제한된 내부 시험으로 확인했습니다. 일상 업무는 사람이 감독합니다.
 
 [ReAct 원 논문](https://arxiv.org/abs/2210.03629) · [판단 흐름도](plates/H72.md) · [인계 사례](plates/S19.md)
+
+## 제2판 읽기
+
+[두 매장의 다섯 차례 고객 지원 실험에서 SWD74부터 SWD78까지 검증 근거와 토큰 사용량을 살펴봅니다.](reading/ko/22.md)
+
+[00](reading/ko/00.md) · [01](reading/ko/01.md) · [06](reading/ko/06.md) · [14](reading/ko/14.md) · [18](reading/ko/18.md) · [21](reading/ko/21.md) · [22](reading/ko/22.md) · [A](reading/ko/A.md) · [D](reading/ko/D.md) · [목차](reading/ko/README.md)
 
 ## 세 장면으로 보는 책
 
@@ -73,7 +79,7 @@
 </tr>
 </table>
 
-## 읽는 순서
+## 초판 · 읽는 순서
 
 각 단계마다 그림과 할 일, 확인 방법이 있습니다. N17은 펜 한 자루와 종이 여덟 장으로 시작할 수 있습니다.
 

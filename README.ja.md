@@ -1,14 +1,14 @@
 <h1 align="center"><img src="art/B01.png" alt="" width="48" valign="middle" /> Nexus-OPC</h1>
 
-<p align="center"><samp>全 13 章 · 97 の手順 · 54 の事例</samp><br /><sub><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <strong>日本語</strong> · <a href="README.ko.md">한국어</a></sub></p>
+<p align="center"><samp>第 2 版 · 全 22 章 · 97 の手順 · 付録 4 編</samp><br /><sub><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <strong>日本語</strong> · <a href="README.ko.md">한국어</a></sub></p>
 
 <h2 align="center">ひとりの会社と 27 人の AI</h2>
 
 <p align="center">Ryuchen による図解ガイド。最初の依頼から第三者の確認までを追い、誰に何を任せ、どこで自分が決めるかを学びます。</p>
 
-<h3 align="center"><a href="book/ja/01.md"><ins>第 1 章から読む →</ins></a> &nbsp;·&nbsp; <a href="book/ja/case.md"><ins>紙で N17 を試す →</ins></a></h3>
+<h3 align="center"><a href="reading/ja/README.md"><ins>第 2 版を読む →</ins></a> &nbsp;·&nbsp; <a href="reading/ja/Nexus-OPC.pdf">PDF</a> &nbsp;·&nbsp; <a href="book/ja/case.md"><ins>紙で N17 を試す →</ins></a></h3>
 
-<p align="center"><a href="book/ja/01.md"><img src="art/studio.png" alt="夜のスタジオで、経営者と AI の仲間が一枚のオレンジ色の依頼票を追う" width="960" /></a></p>
+<p align="center"><a href="reading/ja/README.md"><img src="art/studio.png" alt="夜のスタジオで、経営者と AI の仲間が一枚のオレンジ色の依頼票を追う" width="960" /></a></p>
 
 > **開発継続中**　今後、Nexus-OPC のソースコードをオープンソースとして公開します。現在、このリポジトリでは図解書を公開しています。
 
@@ -33,6 +33,12 @@
 推論と行動を交互に行い、観察に応じて計画を変えるのが ReAct の核です。依頼の追跡、独立確認、修正一回の上限はこのチームで加えたルールです。一部の手順を模擬試験と限定的な内部試験で確認しました。日常業務は人が監督します。
 
 [ReAct 原論文](https://arxiv.org/abs/2210.03629) · [判断の流れ](plates/H72.md) · [引き継ぎ事例](plates/S19.md)
+
+## 第 2 版を読む
+
+[2 店舗で行った 5 回のサポート試験。SWD74 から SWD78 まで、検証の根拠とトークン使用量をたどります。](reading/ja/22.md)
+
+[00](reading/ja/00.md) · [01](reading/ja/01.md) · [06](reading/ja/06.md) · [14](reading/ja/14.md) · [18](reading/ja/18.md) · [21](reading/ja/21.md) · [22](reading/ja/22.md) · [A](reading/ja/A.md) · [D](reading/ja/D.md) · [目次](reading/ja/README.md)
 
 ## 三つの場面から読む
 
@@ -73,7 +79,7 @@
 </tr>
 </table>
 
-## 読み進め方
+## 初版 · 読み進め方
 
 各手順に図、実践課題、確認方法があります。N17 はペンと紙切れ 8 枚で試せます。
 

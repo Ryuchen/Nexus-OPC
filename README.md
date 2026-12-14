@@ -1,14 +1,14 @@
 <h1 align="center"><img src="art/B01.png" alt="" width="48" valign="middle" /> Nexus-OPC</h1>
 
-<p align="center"><samp>13 chapters · 97 hands-on steps · 54 cases</samp><br /><sub><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></sub></p>
+<p align="center"><samp>Second edition · 22 chapters · 97 steps · 4 appendices</samp><br /><sub><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a></sub></p>
 
 <h2 align="center">One founder, 27 AI teammates</h2>
 
 <p align="center">Ryuchen’s illustrated guide to running a one-person company. Follow a task from the first request to independent review, and see which decisions stay with you.</p>
 
-<h3 align="center"><a href="book/en/01.md"><ins>Start reading →</ins></a> &nbsp;·&nbsp; <a href="book/en/case.md"><ins>Try the N17 paper exercise →</ins></a></h3>
+<h3 align="center"><a href="reading/en/README.md"><ins>Read the second edition →</ins></a> &nbsp;·&nbsp; <a href="reading/en/Nexus-OPC.pdf">PDF</a> &nbsp;·&nbsp; <a href="book/en/case.md"><ins>Try the N17 paper exercise →</ins></a></h3>
 
-<p align="center"><a href="book/en/01.md"><img src="art/studio.png" alt="A founder and AI teammates follow an orange ticket through a pixel-art studio at night" width="960" /></a></p>
+<p align="center"><a href="reading/en/README.md"><img src="art/studio.png" alt="A founder and AI teammates follow an orange ticket through a pixel-art studio at night" width="960" /></a></p>
 
 > **In active development**　I’ll open-source the Nexus-OPC software in a future release. For now, this repository is home to the illustrated book.
 
@@ -33,6 +33,12 @@ Within a role, the agent uses tool results to revise its next move. Across roles
 ReAct interleaves reasoning and action, using observations to revise the plan. I added ticket tracking, independent review and a one-revision limit for this team. We’ve tested parts of the design in simulations and limited internal trials. People still oversee day-to-day operations.
 
 [ReAct paper](https://arxiv.org/abs/2210.03629) · [Decision flow](plates/H72.md) · [Handoffs](plates/S19.md)
+
+## Read the second edition
+
+[Two stores, five support trials. Follow the evidence and token costs from SWD74 to SWD78.](reading/en/22.md)
+
+[00](reading/en/00.md) · [01](reading/en/01.md) · [06](reading/en/06.md) · [14](reading/en/14.md) · [18](reading/en/18.md) · [21](reading/en/21.md) · [22](reading/en/22.md) · [A](reading/en/A.md) · [D](reading/en/D.md) · [Contents](reading/en/README.md)
 
 ## Inside the book
 
@@ -73,7 +79,7 @@ ReAct interleaves reasoning and action, using observations to revise the plan. I
 </tr>
 </table>
 
-## Reading guide
+## First edition · Reading guide
 
 Every step pairs a diagram with a task and a way to check your work. For N17, all you need is a pen and eight slips of paper.
 
